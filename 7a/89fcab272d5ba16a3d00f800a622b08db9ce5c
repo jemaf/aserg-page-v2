@@ -1,0 +1,26 @@
+_authors/joao-eduardo-montandon.md
+  s_cea2f11d0e3c5c::t_1ac54ebef5ccc2 13-25,36-77,81-88
+  s_cea2f11d0e3c5c::t_7bd0c32ec80d35 27-35,78-80
+members.md
+  s_cea2f11d0e3c5c::t_c09c51f3eeba52 14,17
+_layouts/author.html
+  s_cea2f11d0e3c5c::t_1ac54ebef5ccc2 11-15
+assets/css/main.css
+  s_cea2f11d0e3c5c::t_1ac54ebef5ccc2 1591-1658
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7a89fcab272d5ba16a3d00f800a622b08db9ce5c",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
