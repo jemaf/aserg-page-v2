@@ -1588,3 +1588,71 @@ a.author-link:active {
 	background: #ff4b33;
 	border-color: #ff4b33;
 }
+
+/* Author page: profile menu, honors board */
+#content ul.profile-menu {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	list-style: none;
+	margin: 4px 0 20px 0;
+	padding: 0;
+}
+#content ul.profile-menu li {
+	margin: 0;
+	padding: 0;
+}
+#content ul.profile-menu li a:link,
+#content ul.profile-menu li a:visited {
+	display: inline-block;
+	padding: 4px 14px;
+	border-radius: 14px;
+	background: #111111;
+	color: #fff;
+	font-size: 13px;
+	text-decoration: none;
+}
+#content ul.profile-menu li a:hover {
+	background: #E87A2D;
+	color: #fff;
+}
+#content .honors-board {
+	display: flex;
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	gap: 16px;
+	padding: 8px 0 16px 0;
+	margin: 8px 0 24px 0;
+}
+#content .honors-board::-webkit-scrollbar {
+	display: none;
+}
+#content .honor-card {
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 auto;
+	width: 170px;
+	height: 170px;
+	box-sizing: border-box;
+	padding: 20px;
+	border-radius: 20px;
+	background-color: #111111;
+	color: #FFFFFF;
+}
+#content .honor-card h4 {
+	margin: 0 0 auto 0;
+	font-size: 22px;
+	color: #FFFFFF;
+}
+#content .honor-card span {
+	font-weight: bold;
+	font-size: 15px;
+	line-height: 1.3;
+	color: #FFFFFF;
+}
+#content .honor-card footer {
+	margin-top: 8px;
+	font-size: 12px;
+	line-height: 1.3;
+	color: rgba(255, 255, 255, 0.75);
+}

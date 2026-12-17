@@ -8,6 +8,11 @@ layout: default
 {% for p in all_pubs %}{% for n in names %}{% if p.authors contains n %}{% assign mine = mine | push: p %}{% break %}{% endif %}{% endfor %}{% endfor %}
 
 <div class="author">
+  {% if page.profiles %}
+  <ul class="profile-menu">
+    {% for profile in page.profiles %}<li><a href="{{ profile.url }}" target="_blank">{{ profile.label }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
   <div class="author-bio">
     {{ content }}
   </div>

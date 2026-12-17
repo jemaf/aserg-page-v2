@@ -11,9 +11,10 @@ title: Members
 {% assign sorted_authors = site.authors | sort: "name" %}
 {% for author in sorted_authors %}{% if author.role == "faculty" %}
   <div class="faculty-card">
-    <a class="faculty-name" href="{% if author.homepage %}{{ author.homepage }}{% else %}{{ author.url | relative_url }}{% endif %}">{{ author.name }}</a>
+    <a class="faculty-name" href="{{ author.url | relative_url }}">{{ author.name }}</a>
     {% if author.position %}<span class="role-badge">{{ author.position }}</span>{% endif %}
     <div class="profile-links">
+      {% if author.homepage %}<a href="{{ author.homepage }}">Homepage</a>{% endif %}
       {% if author.dblp %}<a href="{{ author.dblp }}">DBLP</a>{% endif %}
       {% if author.lattes %}<a href="{{ author.lattes }}">Lattes</a>{% endif %}
       {% if author.csindexbr %}<a href="{{ author.csindexbr }}">CSIndexbr</a>{% endif %}
