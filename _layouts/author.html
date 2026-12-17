@@ -13,7 +13,7 @@ layout: default
   </div>
 
   <h2>Publications</h2>
-  <p>{{ mine | size }} publication{% unless mine.size == 1 %}s{% endunless %} · <a href="{{ '/authors/' | relative_url }}">All authors</a></p>
+  <p>{{ mine | size }} publication{% unless mine.size == 1 %}s{% endunless %} · <a href="{{ '/members/' | relative_url }}">All members</a></p>
 
   {% assign by_year = mine | group_by: "year" | sort: "name" | reverse %}
   {% for year_group in by_year %}
@@ -27,7 +27,7 @@ layout: default
     {% else %}
       [PDF]
     {% endif %}
-    {% include author_links.html authors=publication.authors %}. {{ publication.title }}.
+    {% include author_links.html authors=publication.authors highlight=names %}. {{ publication.title }}.
     {% if publication.type == "conference" %}
       In <em>{{ publication.venue }}</em>, pages {{ publication.pages }}, {{ publication.year }}.
     {% else %}
