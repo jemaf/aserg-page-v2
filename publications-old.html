@@ -17,7 +17,7 @@ sidebar: '<a href="/publications-ptbr/">See also papers in Brazilian conferences
   {% else %}
     [PDF]
   {% endif %}
-  {{ publication.authors | join: ", " }}. {{ publication.title }}. 
+  {% include author_links.html authors=publication.authors %}. {{ publication.title }}. 
   {% if publication.type == "conference" %}
     In <em>{{ publication.venue }}</em>, pages {{ publication.pages }}, {{ publication.year }}.
   {% else %}

@@ -1,0 +1,49 @@
+---
+layout: default
+---
+
+{% assign names = page.aliases | push: page.name %}
+{% assign all_pubs = site.publications | concat: site.publications_ptbr %}
+{% assign mine = "" | split: "" %}
+{% for p in all_pubs %}{% for n in names %}{% if p.authors contains n %}{% assign mine = mine | push: p %}{% break %}{% endif %}{% endfor %}{% endfor %}
+
+<div class="author">
+  <div class="author-bio">
+    {{ content }}
+  </div>
+
+  <h2>Publications</h2>
+  <p>{{ mine | size }} publication{% unless mine.size == 1 %}s{% endunless %} · <a href="{{ '/authors/' | relative_url }}">All authors</a></p>
+
+  {% assign by_year = mine | group_by: "year" | sort: "name" | reverse %}
+  {% for year_group in by_year %}
+  <h3>{{ year_group.name }}</h3>
+  <ol>
+  {% assign year_items = year_group.items | sort: "title" %}
+  {% for publication in year_items %}
+  <li>
+    {% if publication.pdf_url and publication.pdf_url != "#" %}
+      <a href="{{ publication.pdf_url | relative_url }}" target="_blank"><img src="{{ '/assets/pdfs/pdf.png' | relative_url }}" alt="PDF" style="height: 1em; vertical-align: middle;" /></a>
+    {% else %}
+      [PDF]
+    {% endif %}
+    {% include author_links.html authors=publication.authors %}. {{ publication.title }}.
+    {% if publication.type == "conference" %}
+      In <em>{{ publication.venue }}</em>, pages {{ publication.pages }}, {{ publication.year }}.
+    {% else %}
+      <em>{{ publication.venue }}</em>, pages {{ publication.pages }}, {{ publication.year }}.
+    {% endif %}
+    {% if publication.award and publication.award != "" %}
+    <b>{{ publication.award }}.</b>
+    {% endif %}
+    {% if publication.doi_url and publication.doi_url != "" %}
+    <a class="papercite_link" href="{{ publication.doi_url }}">[DOI]</a>
+    {% endif %}
+    {% if publication.slide_url and publication.slide_url != "" %}
+    <a class="papercite_link" href="{{ publication.slide_url }}">[Slides]</a>
+    {% endif %}
+  </li>
+  {% endfor %}
+  </ol>
+  {% endfor %}
+</div>

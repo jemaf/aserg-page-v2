@@ -22,6 +22,9 @@ collections:
     directory: publications-ptbr
   theses:
     output: false
+  authors:
+    output: true
+    permalink: /authors/:name/
 
 # Defaults
 defaults:
