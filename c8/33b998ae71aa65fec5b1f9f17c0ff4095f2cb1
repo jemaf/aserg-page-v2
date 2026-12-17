@@ -1,0 +1,31 @@
+members.md
+  s_cea2f11d0e3c5c::t_4b3b1d8e4cd4d5 28
+  s_cea2f11d0e3c5c::t_1a36385700ac60 19-27,29-37
+  s_cea2f11d0e3c5c::t_478dfcb3f809e0 11-12
+  s_cea2f11d0e3c5c::t_e09f9a3b3b3ebe 6,8-10,13-14,16-18,38
+_authors/marco-tulio-valente.md
+  s_cea2f11d0e3c5c::t_8a022e0e7a1400 5-8
+  s_cea2f11d0e3c5c::t_e09f9a3b3b3ebe 4,9
+_authors/joao-eduardo-montandon.md
+  s_cea2f11d0e3c5c::t_8a022e0e7a1400 5-8
+  s_cea2f11d0e3c5c::t_e09f9a3b3b3ebe 4
+_authors/andre-hora.md
+  s_cea2f11d0e3c5c::t_e09f9a3b3b3ebe 4
+  s_cea2f11d0e3c5c::t_8a022e0e7a1400 5-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c833b998ae71aa65fec5b1f9f17c0ff4095f2cb1",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
