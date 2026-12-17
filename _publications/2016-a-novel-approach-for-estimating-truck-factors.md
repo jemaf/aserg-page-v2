@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "A Novel Approach for Estimating Truck Factors"
-authors: "Guilherme Avelino, Leonardo Passos, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Guilherme Avelino"
+  - "Leonardo Passos"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "24th International Conference on Program Comprehension (ICPC)"
 year: 2016
 pages: "1--10"

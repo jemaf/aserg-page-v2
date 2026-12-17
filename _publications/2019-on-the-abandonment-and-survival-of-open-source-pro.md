@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "On the Abandonment and Survival of Open Source Projects: An Empirical Investigation"
-authors: "Guilherme Avelino, Eleni Constantinou, Marco Tulio Valente, Alexander Serebrenik"
+authors:
+  - "Guilherme Avelino"
+  - "Eleni Constantinou"
+  - "Marco Tulio Valente"
+  - "Alexander Serebrenik"
 venue: "13th International Symposium on Empirical Software Engineering and Measurement(ESEM)"
 year: 2019
 pages: "1--11"

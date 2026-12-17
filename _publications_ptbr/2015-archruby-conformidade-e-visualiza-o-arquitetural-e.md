@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "ArchRuby: Conformidade e Visualização Arquitetural em Linguagens Dinâmicas"
-authors: "Sérgio Miranda; Marco Tulio Valente; Ricardo Terra"
+authors:
+  - "Sérgio Miranda"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
 venue: "VI Brazilian Conference on Software: Theory and Practice (Tools Track)"
 year: 2015
 pages: "p.1-8"

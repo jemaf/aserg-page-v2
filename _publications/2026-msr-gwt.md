@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "GivenWhenThen: A Dataset of BDD Test Scenarios Mined from Open Source Projects  "
-authors: "Luciano Belo de Alcântara Júnior, João Eduardo Montandon"
+authors:
+  - "Luciano Belo de Alcântara Júnior"
+  - "João Eduardo Montandon"
 venue: "23rd International Conference on Mining Software Repositories (MSR)"
 year: 2026
 pages: "1--5"

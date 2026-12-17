@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Assessing Modularity using Co-Change Clusters"
-authors: "Luciana Silva, Marco Tulio Valente, Marcelo Maia"
+authors:
+  - "Luciana Silva"
+  - "Marco Tulio Valente"
+  - "Marcelo Maia"
 venue: "13th International Conference on Modularity"
 year: 2014
 pages: "49--60"

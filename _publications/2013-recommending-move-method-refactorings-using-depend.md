@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Recommending Move Method Refactorings Using Dependency Sets"
-authors: "Vitor Sales, Ricardo Terra, Luis Fernando Miranda, Marco Tulio Valente"
+authors:
+  - "Vitor Sales"
+  - "Ricardo Terra"
+  - "Luis Fernando Miranda"
+  - "Marco Tulio Valente"
 venue: "20th Working Conference on Reverse Engineering (WCRE)"
 year: 2013
 pages: "232--241"

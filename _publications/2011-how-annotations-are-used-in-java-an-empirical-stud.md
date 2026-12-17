@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "How Annotations are Used in Java: An Empirical Study"
-authors: "Henrique Rocha, Marco Tulio Valente"
+authors:
+  - "Henrique Rocha"
+  - "Marco Tulio Valente"
 venue: "23rd International Conference on Software Engineering and Knowledge Engineering (SEKE)"
 year: 2011
 pages: "426--431"

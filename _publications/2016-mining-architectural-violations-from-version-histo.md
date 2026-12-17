@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "Mining Architectural Violations from Version History"
-authors: "Cristiano Maffort, Marco Tulio Valente, Ricardo Terra, Mariza Bigonha, Nicolas Anquetil, Andre Hora"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
+  - "Mariza Bigonha"
+  - "Nicolas Anquetil"
+  - "Andre Hora"
 venue: "Empirical Software Engineering Journal"
 year: 2016
 pages: "854--895"

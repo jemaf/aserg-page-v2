@@ -13,7 +13,9 @@ Os campos abaixo devem ser preenchidos com as informações correspondentes à p
 ---
 layout: publication
 title: "[TÍTULO DA PUBLICAÇÃO]"
-authors: "[Autor 1, Autor 2]"
+authors:
+  - "[Autor 1]"
+  - "[Autor 2]"
 venue: "[Nome da Conferência/Periódico]"
 year: [ANO]
 pages: "[Faixa de páginas, ex: 1--5]"
@@ -52,7 +54,9 @@ O bibtex do artigo deve ir no body do arquivo markdown, dentro de um bloco de c�
 ---
 layout: publication
 title: "Um Estudo sobre Algoritmos de Classificação"
-authors: "Ana Pereira, Carlos Souza"
+authors:
+  - "Ana Pereira"
+  - "Carlos Souza"
 venue: "Conferência Brasileira de Inteligência Artificial"
 year: 2022
 pages: "10--20"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "How Are Framework Code Samples Maintained and Used by Developers? The Case of Android and Spring Boot."
-authors: "Gabriel Menezes, Bruno Cafeo, Andre Hora"
+authors:
+  - "Gabriel Menezes"
+  - "Bruno Cafeo"
+  - "Andre Hora"
 venue: "Journal of Systems and Software"
 year: 2021
 pages: "1--30"

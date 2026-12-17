@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "Characterizing Top Ranked Code Examples in Google"
-authors: "Andre Hora"
+authors:
+  - "Andre Hora"
 venue: "Journal of Systems and Software"
 year: 2021
 pages: "1--15"

@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "ModularityCheck: A Tool for Assessing Modularity using Co-Change Clusters"
-authors: "Luciana Silva; Daniel Felix; Marco Tulio Valente; Marcelo Maia"
+authors:
+  - "Luciana Silva"
+  - "Daniel Felix"
+  - "Marco Tulio Valente"
+  - "Marcelo Maia"
 venue: "V Brazilian Conference on Software: Theory and Practice (Tools Track)"
 year: 2014
 pages: "p.1-8"

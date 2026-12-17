@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Towards a Catalog of Refactorings for Elixir"
-authors: "Lucas Vegi, Marco Tulio Valente"
+authors:
+  - "Lucas Vegi"
+  - "Marco Tulio Valente"
 venue: "39th International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2023
 pages: "1--5"

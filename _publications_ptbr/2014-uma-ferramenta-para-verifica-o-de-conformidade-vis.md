@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Uma Ferramenta para Verificação de Conformidade Visando Diferentes Percepções de Arquiteturas de Software"
-authors: "Izabela Melo; Dalton Serey; Marco Tulio Valente"
+authors:
+  - "Izabela Melo"
+  - "Dalton Serey"
+  - "Marco Tulio Valente"
 venue: "V Brazilian Conference on Software: Theory and Practice (Tools Track)"
 year: 2014
 pages: "p.1-8"

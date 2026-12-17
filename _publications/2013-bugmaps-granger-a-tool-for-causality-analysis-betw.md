@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "BugMaps-Granger: A Tool for Causality Analysis between Source Code Metrics and Bugs"
-authors: "Cesar Couto, Pedro Pires, Marco Tulio Valente, Roberto Bigonha, Andre Hora, Nicolas Anquetil"
+authors:
+  - "Cesar Couto"
+  - "Pedro Pires"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Andre Hora"
+  - "Nicolas Anquetil"
 venue: "4th Brazilian Conference on Software: Theory and Practice (CBSoft), Tools Demonstration Track"
 year: 2013
 pages: "1--6"

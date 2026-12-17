@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Why We Engage in FLOSS: Answers from Core Developers"
-authors: "Jailton Coelho, Marco Tulio Valente, Luciana L. Silva, Andre Hora"
+authors:
+  - "Jailton Coelho"
+  - "Marco Tulio Valente"
+  - "Luciana L. Silva"
+  - "Andre Hora"
 venue: "11th International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE)"
 year: 2018
 pages: "14--21"

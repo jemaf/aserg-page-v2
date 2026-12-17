@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Identifying Unmaintained Projects in GitHub"
-authors: "Jailton Coelho, Marco Tulio Valente, Luciana L. Silva, Emad Shihab"
+authors:
+  - "Jailton Coelho"
+  - "Marco Tulio Valente"
+  - "Luciana L. Silva"
+  - "Emad Shihab"
 venue: "12th International Symposium on Empirical Software Engineering and Measurement (ESEM)"
 year: 2018
 pages: "1-10"

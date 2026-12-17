@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Decoding the Configuration of AI Coding Agents: Insights from Claude Code Projects"
-authors: "Helio Victor F. Santos, Vitor Costa, Joao Eduardo Montandon, Marco Tulio Valente"
+authors:
+  - "Helio Victor F. Santos"
+  - "Vitor Costa"
+  - "Joao Eduardo Montandon"
+  - "Marco Tulio Valente"
 venue: "1st International Workshop on Agentic Engineering"
 year: 2026
 pages: "1--5"

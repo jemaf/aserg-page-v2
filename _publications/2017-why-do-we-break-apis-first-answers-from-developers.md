@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Why do We Break APIs? First Answers from Developers"
-authors: "Laerte Xavier, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Laerte Xavier"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "24th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2017
 pages: "392--396"

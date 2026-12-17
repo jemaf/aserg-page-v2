@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Towards a Technique for Extracting Microservices from Monolithic Enterprise Systems"
-authors: "Alessandra Levcovitz; Ricardo Terra; Marco Tulio Valente"
+authors:
+  - "Alessandra Levcovitz"
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "3rd Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2015
 pages: "p.97-104"

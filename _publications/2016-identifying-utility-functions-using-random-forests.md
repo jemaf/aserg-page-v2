@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Identifying Utility Functions using Random Forests"
-authors: "Tamara Mendes, Marco Tulio Valente, Andre Hora, Alexander Serebrenik"
+authors:
+  - "Tamara Mendes"
+  - "Marco Tulio Valente"
+  - "Andre Hora"
+  - "Alexander Serebrenik"
 venue: "23rd International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2016
 pages: "614--618"

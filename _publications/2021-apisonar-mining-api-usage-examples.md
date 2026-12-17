@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "APISonar: Mining API usage examples"
-authors: "Andre Hora"
+authors:
+  - "Andre Hora"
 venue: "Software: Practice and Experience"
 year: 2021
 pages: "319--352"

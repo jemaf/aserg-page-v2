@@ -15,7 +15,7 @@ title: Papers in Brazilian Conferences
   {% else %}
     [PDF]
   {% endif %}
-  {{ publication.authors }}. {{ publication.title }}. 
+  {{ publication.authors | join: ", " }}. {{ publication.title }}. 
   {% if publication.type == "conference" %}
     In <em>{{ publication.venue }}</em>, {{ publication.pages }}, {{ publication.year }}.
   {% else %}

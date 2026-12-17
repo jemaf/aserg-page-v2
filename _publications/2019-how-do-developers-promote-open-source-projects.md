@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "How do Developers Promote Open Source Projects?"
-authors: "Hudson Borges, Marco Tulio Valente"
+authors:
+  - "Hudson Borges"
+  - "Marco Tulio Valente"
 venue: "IEEE Computer"
 year: 2019
 pages: "27--33"

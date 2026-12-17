@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Uma Meta-Ferramenta para Detecção de Defeitos"
-authors: "Silvio José de Souza; João Eduardo Montandon de Araújo Filho; Marco Tulio Valente"
+authors:
+  - "Silvio José de Souza"
+  - "João Eduardo Montandon de Araújo Filho"
+  - "Marco Tulio Valente"
 venue: "VII Workshop de Manutenção de Software Moderna (WMSWM)"
 year: 2010
 pages: "p.1-8"

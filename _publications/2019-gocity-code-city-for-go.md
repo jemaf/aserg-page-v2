@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "GoCity: Code City for Go"
-authors: "Rodrigo Brito, Aline Brito, Gleison Brito, Marco Tulio Valente"
+authors:
+  - "Rodrigo Brito"
+  - "Aline Brito"
+  - "Gleison Brito"
+  - "Marco Tulio Valente"
 venue: "26th International Conference on Software Analysis, Evolution and Reengineering (SANER), Tool Track"
 year: 2019
 pages: "649--653"

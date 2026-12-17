@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Co-Change Patterns: A Large Scale Empirical Study"
-authors: "Luciana Silva, Marco Tulio Valente, Marcelo Maia"
+authors:
+  - "Luciana Silva"
+  - "Marco Tulio Valente"
+  - "Marcelo Maia"
 venue: "Journal of Systems and Software"
 year: 2019
 pages: "196--214"

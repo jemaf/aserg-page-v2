@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Proceedings of the 3rd Latin American Workshop on Aspect-Oriented Software Development"
-authors: "Marco Tulio Valente; Fernando Castor"
+authors:
+  - "Marco Tulio Valente"
+  - "Fernando Castor"
 venue: "2009"
 year: 2009
 pages: ""

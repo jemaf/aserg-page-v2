@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Metrics-based Detection of Similar Software"
-authors: "Paloma Oliveira, Hudson Borges, Marco Tulio Valente, Heitor Costa"
+authors:
+  - "Paloma Oliveira"
+  - "Hudson Borges"
+  - "Marco Tulio Valente"
+  - "Heitor Costa"
 venue: "25th International Conference on Software Engineering and Knowledge Engineering (SEKE)"
 year: 2013
 pages: "447--450"

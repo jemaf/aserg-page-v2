@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Towards a Catalog of Composite Refactorings"
-authors: "Aline Brito, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "Journal of Software: Evolution and Process"
 year: 2024
 pages: "1--22"

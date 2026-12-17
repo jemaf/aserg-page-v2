@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Lime Revisited"
-authors: "Bogdan Carbunar, Marco Tulio Valente, Jan Vitek"
+authors:
+  - "Bogdan Carbunar"
+  - "Marco Tulio Valente"
+  - "Jan Vitek"
 venue: "5th IEEE International Conference on Mobile Agents (MA)"
 year: 2001
 pages: "54--69"

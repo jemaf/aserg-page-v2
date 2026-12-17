@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Supporting Disconnected Operation in a Mobile Object System"
-authors: "Marco Tulio Valente, Roberto Bigonha, Mariza Bigonha, Antonio A.F. Loureiro"
+authors:
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Mariza Bigonha"
+  - "Antonio A.F. Loureiro"
 venue: "7th ECOOP Workshop on Mobile Object Systems"
 year: 2001
 pages: "1--11"

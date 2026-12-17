@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "NextFlow: Um Framework para Mapeamento de Processos de Negócio e Objetos"
-authors: "Rogel Garcia, Marco Tulio Valente"
+authors:
+  - "Rogel Garcia"
+  - "Marco Tulio Valente"
 venue: "IV Congresso Brasileiro de Software: Teoria e Prática (Sessão de Ferramentas)"
 year: 2013
 pages: "p.1-6"

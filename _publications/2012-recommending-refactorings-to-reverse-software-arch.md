@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Recommending Refactorings to Reverse Software Architecture Erosion"
-authors: "Ricardo Terra, Marco Tulio Valente, Krzysztof Czarnecki, Roberto S. Bigonha"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
+  - "Krzysztof Czarnecki"
+  - "Roberto S. Bigonha"
 venue: "16th European Conference on Software Maintenance and Reengineering (CSMR)"
 year: 2012
 pages: "335--340"

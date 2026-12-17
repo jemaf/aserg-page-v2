@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Documenting APIs with Examples: Lessons Learned with the APIMiner Platform"
-authors: "Joao Eduardo Montandon, Hudson Borges, Daniel Felix, Marco Tulio Valente"
+authors:
+  - "Joao Eduardo Montandon"
+  - "Hudson Borges"
+  - "Daniel Felix"
+  - "Marco Tulio Valente"
 venue: "20th Working Conference on Reverse Engineering (WCRE)"
 year: 2013
 pages: "401--408"

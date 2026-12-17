@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "Mining Architectural Patterns Using Association Rules"
-authors: "Cristiano Maffort, Marco Tulio Valente, Mariza Bigonha, Andre Hora, Nicolas Anquetil, Jonata Menezes"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
+  - "Mariza Bigonha"
+  - "Andre Hora"
+  - "Nicolas Anquetil"
+  - "Jonata Menezes"
 venue: "25th International Conference on Software Engineering and Knowledge Engineering (SEKE)"
 year: 2013
 pages: "375--380"

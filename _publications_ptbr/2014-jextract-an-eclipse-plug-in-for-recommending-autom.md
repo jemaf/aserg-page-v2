@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "JExtract: An Eclipse Plug-in for Recommending Automated Extract Method Refactorings"
-authors: "Danilo Silva; Ricardo Terra; Marco Tulio Valente"
+authors:
+  - "Danilo Silva"
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "V Brazilian Conference on Software: Theory and Practice (Tools Track)"
 year: 2014
 pages: "p.1-8"

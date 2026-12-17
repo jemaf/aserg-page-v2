@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Refactoring Graphs: Assessing Refactoring over Time"
-authors: "Aline Brito, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "27th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2020
 pages: "367-377"

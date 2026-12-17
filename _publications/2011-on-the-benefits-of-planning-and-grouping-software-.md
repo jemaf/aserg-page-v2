@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "On the Benefits of Planning and Grouping Software Maintenance Requests"
-authors: "Gladston Aparecido, Marcelo Nassau, Humberto Mossri, Humberto Marques-Neto, Marco Tulio Valente"
+authors:
+  - "Gladston Aparecido"
+  - "Marcelo Nassau"
+  - "Humberto Mossri"
+  - "Humberto Marques-Neto"
+  - "Marco Tulio Valente"
 venue: "15th European Conference on Software Maintenance and Reengineering (CSMR)"
 year: 2011
 pages: "55--64"

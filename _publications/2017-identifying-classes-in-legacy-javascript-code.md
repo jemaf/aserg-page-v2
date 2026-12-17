@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Identifying Classes in Legacy JavaScript Code"
-authors: "Leonardo Humberto Silva, Marco Tulio Valente, Alexandre Bergel, Nicolas Anquetil, Anne Etien"
+authors:
+  - "Leonardo Humberto Silva"
+  - "Marco Tulio Valente"
+  - "Alexandre Bergel"
+  - "Nicolas Anquetil"
+  - "Anne Etien"
 venue: "Journal of Software: Evolution and Process"
 year: 2017
 pages: "1--20"

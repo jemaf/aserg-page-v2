@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Modularizing Communication Middleware Concerns Using Aspects"
-authors: "Cristiano Maffort, Marco Tulio Valente"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
 venue: "Journal of the Brazilian Computer Society"
 year: 2007
 pages: "81--95"

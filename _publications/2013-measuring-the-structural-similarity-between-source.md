@@ -1,7 +1,14 @@
 ---
 layout: publication
 title: "Measuring the Structural Similarity between Source Code Entities"
-authors: "Ricardo Terra, Joao Brunet, Luis Miranda, Marco Tulio Valente, Dalton Serey, Douglas Castilho, Roberto Bigonha"
+authors:
+  - "Ricardo Terra"
+  - "Joao Brunet"
+  - "Luis Miranda"
+  - "Marco Tulio Valente"
+  - "Dalton Serey"
+  - "Douglas Castilho"
+  - "Roberto Bigonha"
 venue: "25th International Conference on Software Engineering and Knowledge Engineering (SEKE)"
 year: 2013
 pages: "753--758"

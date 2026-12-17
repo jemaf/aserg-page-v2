@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "JMove: A Novel Heuristic and Tool to Detect Move Method Refactoring Opportunities"
-authors: "Ricardo Terra, Marco Tulio Valente, Sergio Miranda, and Vitor Sales"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
+  - "Sergio Miranda"
+  - "Vitor Sales"
 venue: "Journal of Systems and Software"
 year: 2018
 pages: "19--36"
@@ -13,7 +17,7 @@ award: ""
 
 {% raw %}
 @article{jss-2018-jmove, 
-  author = {Ricardo Terra and Marco Tulio Valente and Sergio Miranda and and Vitor Sales}, 
+  author = {Ricardo Terra and Marco Tulio Valente and Sergio Miranda and Vitor Sales}, 
   title = {{JMove}: A Novel Heuristic and Tool to Detect Move Method Refactoring Opportunities}, 
   journal = {Journal of Systems and Software}, 
   year = {2018}, 

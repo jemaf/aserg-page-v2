@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "MiG.4: A Curated Dataset of Library Migrations in Java and Python"
-authors: "Matheus Barbosa, Pedro Baptista, João Eduardo Montandon"
+authors:
+  - "Matheus Barbosa"
+  - "Pedro Baptista"
+  - "João Eduardo Montandon"
 venue: "IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering (FORGE)"
 year: 2026
 pages: "1--5"

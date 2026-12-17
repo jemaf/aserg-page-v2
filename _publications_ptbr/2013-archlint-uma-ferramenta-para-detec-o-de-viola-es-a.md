@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "ArchLint: Uma Ferramenta para Detecção de Violações Arquiteturais usando Histórico de Versões"
-authors: "Cristiano Maffort; Marco Tulio Valente; Mariza Bigonha; Leonardo Humberto Silva; Gladston Aparecido"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
+  - "Mariza Bigonha"
+  - "Leonardo Humberto Silva"
+  - "Gladston Aparecido"
 venue: "IV Congresso Brasileiro de Software: Teoria e Prática (Sessão de Ferramentas)"
 year: 2013
 pages: "p.1-6"

@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Arcademis: A Framework for Object Oriented Communication Middleware Development"
-authors: "Fernando Pereira, Marco Tulio Valente, Roberto Bigonha, Mariza Bigonha"
+authors:
+  - "Fernando Pereira"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Mariza Bigonha"
 venue: "Software: Practice and Experience"
 year: 2006
 pages: "495-512"

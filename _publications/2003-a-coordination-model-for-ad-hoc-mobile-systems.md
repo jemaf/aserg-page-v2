@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "A Coordination Model for Ad Hoc Mobile Systems"
-authors: "Marco Tulio Valente, Fernando Pereira, Roberto Bigonha, Mariza Bigonha"
+authors:
+  - "Marco Tulio Valente"
+  - "Fernando Pereira"
+  - "Roberto Bigonha"
+  - "Mariza Bigonha"
 venue: "9th European Conference on Parallel Processing (Europar)"
 year: 2003
 pages: "1074--1081"

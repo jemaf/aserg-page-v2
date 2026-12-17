@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "AngularJS Performance: A Survey Study"
-authors: "Miguel Ramos, Marco Tulio Valente, Ricardo Terra"
+authors:
+  - "Miguel Ramos"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
 venue: "IEEE Software"
 year: 2018
 pages: "72--79"

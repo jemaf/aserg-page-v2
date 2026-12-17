@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Mining usage patterns for the Android API"
-authors: "Hudson Borges, Marco Tulio Valente"
+authors:
+  - "Hudson Borges"
+  - "Marco Tulio Valente"
 venue: "PeerJ Computer Science"
 year: 2015
 pages: "1--13"

@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Mind the gap: Linking refactorings and code smells in Elixir"
-authors: "Lucas Vegi, Marco Tulio Valente"
+authors:
+  - "Lucas Vegi"
+  - "Marco Tulio Valente"
 venue: "Journal of Software: Evolution and Process"
 year: 2026
 pages: "1--47"

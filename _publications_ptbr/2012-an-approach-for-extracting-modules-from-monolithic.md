@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "An Approach for Extracting Modules from Monolithic Software Architectures"
-authors: "Ricardo Terra; Marco Tulio Valente; Roberto Bigonha"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
 venue: "IX Workshop de Manutenção de Software Moderna (WMSWM)"
 year: 2012
 pages: "p.1-8"

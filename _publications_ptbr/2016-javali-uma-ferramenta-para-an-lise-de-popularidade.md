@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "JAVALI: Uma Ferramenta para Análise de Popularidade de APIs Java"
-authors: "Aline Brito; Andre Hora; Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "VII Brazilian Conference on Software: Theory and Practice (CBSoft, Tools Track)"
 year: 2016
 pages: "p.1-8"

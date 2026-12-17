@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "JSClassFinder: A Tool to Detect Class-like Structures in JavaScript"
-authors: "Leonardo Humberto Silva; Daniel Félix; Marco Tulio Valente; Alexandre Bergel; Nicolas Anquetil; Anne Etien"
+authors:
+  - "Leonardo Humberto Silva"
+  - "Daniel Félix"
+  - "Marco Tulio Valente"
+  - "Alexandre Bergel"
+  - "Nicolas Anquetil"
+  - "Anne Etien"
 venue: "VI Brazilian Conference on Software: Theory and Practice (Tools Track)"
 year: 2015
 pages: "p.1-8"

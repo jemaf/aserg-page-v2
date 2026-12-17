@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Identificação de Smells em Testes Fim-a-Fim Implementados em Cypress"
-authors: "Larissa Bicalho, João Eduardo Montandon, Marco Tulio Valente"
+authors:
+  - "Larissa Bicalho"
+  - "João Eduardo Montandon"
+  - "Marco Tulio Valente"
 venue: "XII Workshop de Visualização, Evolução e Manutenção de Software (VEM)"
 year: 2024
 pages: "1--8"

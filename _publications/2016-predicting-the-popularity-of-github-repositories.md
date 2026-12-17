@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Predicting the Popularity of GitHub Repositories"
-authors: "Hudson Borges, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Hudson Borges"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "12th International Conference on Predictive Models and Data Analytics in Software Engineering (PROMISE)"
 year: 2016
 pages: "1--10"

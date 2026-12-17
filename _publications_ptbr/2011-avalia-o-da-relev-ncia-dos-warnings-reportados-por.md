@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Avaliação da Relevância dos Warnings Reportados por Ferramentas para Detecção de Defeitos baseadas em Análise Estática"
-authors: "João Eduardo Montandon de Araújo Filho; Marco Tulio Valente"
+authors:
+  - "João Eduardo Montandon de Araújo Filho"
+  - "Marco Tulio Valente"
 venue: "Revista Eletrônica de Iniciação Científica (REIC)"
 year: 2011
 pages: "Sociedade Brasileira de Computação, 2012"

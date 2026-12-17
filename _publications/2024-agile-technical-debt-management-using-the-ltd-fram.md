@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Agile Technical Debt Management using the LTD Framework"
-authors: "Laerte Xavier, Rodrigo dos Santos, Sandalo Bessa, Marco Tulio Valente"
+authors:
+  - "Laerte Xavier"
+  - "Rodrigo dos Santos"
+  - "Sandalo Bessa"
+  - "Marco Tulio Valente"
 venue: "ACM SIGSOFT Software Engineering Notes"
 year: 2024
 pages: "13--23"

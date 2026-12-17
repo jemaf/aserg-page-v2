@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Are game engines software frameworks? A three-perspective study"
-authors: "Cristiano Politowski, Fabio Petrillo, Joao Eduardo Montandon, Marco Tulio Valente, Yann-Gael Gueheneu"
+authors:
+  - "Cristiano Politowski"
+  - "Fabio Petrillo"
+  - "Joao Eduardo Montandon"
+  - "Marco Tulio Valente"
+  - "Yann-Gael Gueheneu"
 venue: "Journal of Systems and Software"
 year: 2021
 pages: "1--17"

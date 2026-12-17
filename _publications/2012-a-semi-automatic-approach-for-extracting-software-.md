@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "A Semi-automatic Approach for Extracting Software Product Lines"
-authors: "Marco Tulio Valente, Virgilio Borges, Leonardo Passos"
+authors:
+  - "Marco Tulio Valente"
+  - "Virgilio Borges"
+  - "Leonardo Passos"
 venue: "IEEE Transactions on Software Engineering"
 year: 2012
 pages: "737--754"

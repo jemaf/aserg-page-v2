@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Identifying Experts in Software Libraries and Frameworks among GitHub Users"
-authors: "Joao Eduardo Montandon, Luciana L. Silva, Marco Tulio Valente"
+authors:
+  - "Joao Eduardo Montandon"
+  - "Luciana L. Silva"
+  - "Marco Tulio Valente"
 venue: "16th International Conference on Mining Software Repositories (MSR)"
 year: 2019
 pages: "276--287"

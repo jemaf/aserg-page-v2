@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "On the Use of Replacement Messages in API Deprecation: An Empirical Study"
-authors: "Gleison Brito, Andre Hora, Marco Tulio Valente, Romain Robbes"
+authors:
+  - "Gleison Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
+  - "Romain Robbes"
 venue: "Journal of Systems and Software"
 year: 2018
 pages: "306--321"

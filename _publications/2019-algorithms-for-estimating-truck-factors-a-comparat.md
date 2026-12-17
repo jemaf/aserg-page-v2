@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Algorithms for Estimating Truck Factors: A Comparative Study"
-authors: "Mivian Ferreira, Thais Mombach, Marco Tulio Valente, Kecia Ferreira"
+authors:
+  - "Mivian Ferreira"
+  - "Thais Mombach"
+  - "Marco Tulio Valente"
+  - "Kecia Ferreira"
 venue: "Software Quality Journal"
 year: 2019
 pages: "1--37"

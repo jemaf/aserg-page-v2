@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Does Feature Scattering Follow Power-Law Distributions? An Investigation of Five Pre-Processor-Based Systems"
-authors: "Rodrigo Queiroz, Leonardo Passos, Marco Tulio Valente, Sven Apel, Krzysztof Czarnecki"
+authors:
+  - "Rodrigo Queiroz"
+  - "Leonardo Passos"
+  - "Marco Tulio Valente"
+  - "Sven Apel"
+  - "Krzysztof Czarnecki"
 venue: "6th International Workshop on Feature-Oriented Software Development (FOSD)"
 year: 2014
 pages: "23--29"

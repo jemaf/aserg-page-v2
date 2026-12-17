@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Predicting Software Defects with Causality Tests"
-authors: "Cesar Couto, Pedro Pires, Marco Tulio Valente, Roberto Bigonha, Nicolas Anquetil"
+authors:
+  - "Cesar Couto"
+  - "Pedro Pires"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Nicolas Anquetil"
 venue: "Journal of Systems and Software"
 year: 2014
 pages: "24--41"

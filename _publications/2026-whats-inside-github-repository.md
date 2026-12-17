@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "What's Inside a GitHub Repository? An Empirical Study on the Contents of 10K Projects"
-authors: "Andre Hora, Diego Elias Costa, João Eduardo Montandon"
+authors:
+  - "Andre Hora"
+  - "Diego Elias Costa"
+  - "João Eduardo Montandon"
 venue: "42nd International Conference on Software Maintenance and Evolution (ICSME-NIER)"
 year: 2026
 pages: "1--5"

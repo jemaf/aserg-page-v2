@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "A Dependency Constraint Language to Manage Object-Oriented Software Architectures"
-authors: "Ricardo Terra, Marco Tulio Valente"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "Software: Practice and Experience"
 year: 2009
 pages: "1073--1094"

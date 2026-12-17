@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Do Developers Deprecate APIs with Replacement Messages? A Large-scale Analysis on Java Systems"
-authors: "Gleison Brito, Andre Hora, Marco Tulio Valente, Romain Robbes"
+authors:
+  - "Gleison Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
+  - "Romain Robbes"
 venue: "23rd International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2016
 pages: "360--369"

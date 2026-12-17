@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "RefDiff: Detecting Refactorings in Version Histories"
-authors: "Danilo Silva, Marco Tulio Valente"
+authors:
+  - "Danilo Silva"
+  - "Marco Tulio Valente"
 venue: "14th International Conference on Mining Software Repositories (MSR)"
 year: 2017
 pages: "1--11"

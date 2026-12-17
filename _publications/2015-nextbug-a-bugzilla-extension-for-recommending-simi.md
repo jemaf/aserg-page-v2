@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "NextBug: a Bugzilla extension for recommending similar bugs"
-authors: "Henrique Rocha, Guilherme Oliveira, Humberto Maques-Neto, Marco Tulio Valente"
+authors:
+  - "Henrique Rocha"
+  - "Guilherme Oliveira"
+  - "Humberto Maques-Neto"
+  - "Marco Tulio Valente"
 venue: "Journal of Software Engineering Research and Development"
 year: 2015
 pages: "1--14"

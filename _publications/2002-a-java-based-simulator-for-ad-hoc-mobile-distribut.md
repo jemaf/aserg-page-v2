@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "A Java-based Simulator for Ad Hoc Mobile Distributed Systems"
-authors: "Fernando Pereira, Marco Tulio Valente, Roberto Bigonha, Mariza Bigonha"
+authors:
+  - "Fernando Pereira"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Mariza Bigonha"
 venue: "2nd International Workshop on Scientific Engineering of Distributed Java Applications (FIDJI)"
 year: 2002
 pages: "227--236"

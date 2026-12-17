@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Remodularization Analysis Using Semantic Clustering"
-authors: "Gustavo Santos, Marco Tulio Valente, Nicolas Anquetil"
+authors:
+  - "Gustavo Santos"
+  - "Marco Tulio Valente"
+  - "Nicolas Anquetil"
 venue: "IEEE Conference on Software Maintenance, Reengineering and Reverse Engineering (CSMR-WCRE)"
 year: 2014
 pages: "224--233"

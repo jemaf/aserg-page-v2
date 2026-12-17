@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Aspectos para Construção de Aplicações Distribuídas"
-authors: "Cristiano Amaral Maffort; Marco Tulio Valente"
+authors:
+  - "Cristiano Amaral Maffort"
+  - "Marco Tulio Valente"
 venue: "XX Simpósio Brasileiro de Engenharia de Software (SBES)"
 year: 2006
 pages: "p.271-286"

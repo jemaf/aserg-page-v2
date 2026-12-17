@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "A Remote Display System for Java-based Mobile Application"
-authors: "Andre Tavares, Marco Tulio Valente"
+authors:
+  - "Andre Tavares"
+  - "Marco Tulio Valente"
 venue: "23rd ACM Symposium on Applied Computing (SAC)"
 year: 2008
 pages: "1918--1922"

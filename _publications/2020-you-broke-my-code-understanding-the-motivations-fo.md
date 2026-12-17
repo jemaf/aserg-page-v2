@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "You Broke My Code: Understanding the Motivations for Breaking Changes in APIs"
-authors: "Aline Brito, Marco Tulio Valente, Laerte Xavier, Andre Hora"
+authors:
+  - "Aline Brito"
+  - "Marco Tulio Valente"
+  - "Laerte Xavier"
+  - "Andre Hora"
 venue: "Empirical Software Engineering"
 year: 2020
 pages: "1458–1492"

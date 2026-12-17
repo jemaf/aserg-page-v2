@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "JavaScript API Deprecation Landscape: A Survey and Mining Study"
-authors: "Romulo Nascimento, Eduardo Figueiredo, Andre Hora"
+authors:
+  - "Romulo Nascimento"
+  - "Eduardo Figueiredo"
+  - "Andre Hora"
 venue: "IEEE Software"
 year: 2021
 pages: "1--15"

@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "A Gentle Introduction to OSGi"
-authors: "Andre Tavares, Marco Tulio Valente"
+authors:
+  - "Andre Tavares"
+  - "Marco Tulio Valente"
 venue: "ACM SIGSOFT Software Engineering Notes"
 year: 2008
 pages: "1--5"

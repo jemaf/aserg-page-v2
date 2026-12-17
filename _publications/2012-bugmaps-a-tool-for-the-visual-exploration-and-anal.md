@@ -1,7 +1,14 @@
 ---
 layout: publication
 title: "BugMaps: A Tool for the Visual Exploration and Analysis of Bugs"
-authors: "Andre Hora, Cesar Couto, Nicolas Anquetil, Stephane Ducasse, Muhammad Bhatti, Marco Tulio Valente, Julio Martins"
+authors:
+  - "Andre Hora"
+  - "Cesar Couto"
+  - "Nicolas Anquetil"
+  - "Stephane Ducasse"
+  - "Muhammad Bhatti"
+  - "Marco Tulio Valente"
+  - "Julio Martins"
 venue: "16th European Conference on Software Maintenance and Reengineering (CSMR), Tool Demonstration Track"
 year: 2012
 pages: "523--526"

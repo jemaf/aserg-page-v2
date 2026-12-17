@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "RTTool: A Tool for Extracting Relative Thresholds for Source Code Metrics"
-authors: "Paloma Oliveira, Fernando Lima, Marco Tulio Valente, Alexander Serebrenik"
+authors:
+  - "Paloma Oliveira"
+  - "Fernando Lima"
+  - "Marco Tulio Valente"
+  - "Alexander Serebrenik"
 venue: "30th International Conference on Software Maintenance and Evolution (ICSME), Tool Demo Track"
 year: 2014
 pages: "629--632"

@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "AngularJS in the Wild: A Survey with 460 Developers"
-authors: "Miguel Ramos, Marco Tulio Valente, Ricardo Terra, Gustavo Santos"
+authors:
+  - "Miguel Ramos"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
+  - "Gustavo Santos"
 venue: "7th Workshop on Evaluation and Usability of Programming Languages and Tools"
 year: 2016
 pages: "9--16"

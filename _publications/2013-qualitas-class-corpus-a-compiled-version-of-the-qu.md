@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Qualitas.class Corpus: A Compiled Version of the Qualitas Corpus"
-authors: "Ricardo Terra, Luis Fernando Miranda, Marco Tulio Valente, Roberto S. Bigonha"
+authors:
+  - "Ricardo Terra"
+  - "Luis Fernando Miranda"
+  - "Marco Tulio Valente"
+  - "Roberto S. Bigonha"
 venue: "ACM SIGSOFT Software Engineering Notes"
 year: 2013
 pages: "1--4"

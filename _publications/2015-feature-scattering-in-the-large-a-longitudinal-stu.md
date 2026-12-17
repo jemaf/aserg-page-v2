@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "Feature Scattering in the Large: A Longitudinal Study of Linux Kernel Device Drivers"
-authors: "Leonardo Passos, Jesus Padilla, Thorsten Berger, Sven Apel, Krzysztof Czarnecki, Marco Tulio Valente"
+authors:
+  - "Leonardo Passos"
+  - "Jesus Padilla"
+  - "Thorsten Berger"
+  - "Sven Apel"
+  - "Krzysztof Czarnecki"
+  - "Marco Tulio Valente"
 venue: "14th International Conference on Modularity"
 year: 2015
 pages: "81--92"

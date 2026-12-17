@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "NextBug: A Tool for Recommending Similar Bugs in Open-Source Systems"
-authors: "Henrique Rocha, Guilherme Oliveira, Humberto Maques-Neto, Marco Tulio Valente"
+authors:
+  - "Henrique Rocha"
+  - "Guilherme Oliveira"
+  - "Humberto Maques-Neto"
+  - "Marco Tulio Valente"
 venue: "5th Brazilian Conference on Software: Theory and Practice (CBSoft), Tools Demonstration Track"
 year: 2014
 pages: "1--6"

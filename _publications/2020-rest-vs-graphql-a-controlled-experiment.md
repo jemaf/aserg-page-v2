@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "REST vs GraphQL: A Controlled Experiment"
-authors: "Gleison Brito, Marco Tulio Valente"
+authors:
+  - "Gleison Brito"
+  - "Marco Tulio Valente"
 venue: "IEEE International Conference on Software Architecture (ICSA)"
 year: 2020
 pages: "1--11"

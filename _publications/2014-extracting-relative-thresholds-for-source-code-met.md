@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Extracting Relative Thresholds for Source Code Metrics"
-authors: "Paloma Oliveira, Marco Tulio Valente, Fernando Lima"
+authors:
+  - "Paloma Oliveira"
+  - "Marco Tulio Valente"
+  - "Fernando Lima"
 venue: "IEEE Conference on Software Maintenance, Reengineering and Reverse Engineering (CSMR-WCRE)"
 year: 2014
 pages: "254--263"

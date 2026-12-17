@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "RAID: Tool Support for Refactoring-Aware Code Reviews"
-authors: "Rodrigo Brito, Marco Tulio Valente"
+authors:
+  - "Rodrigo Brito"
+  - "Marco Tulio Valente"
 venue: "29th International Conference on Program Comprehension (ICPC)"
 year: 2021
 pages: "1--11"

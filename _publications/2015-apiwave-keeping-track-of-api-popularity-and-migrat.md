@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "apiwave: Keeping Track of API Popularity and Migration"
-authors: "Andre Hora, Marco Tulio Valente"
+authors:
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "31st IEEE International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2015
 pages: "321--323"

@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Sensibilidade ao Contexto em Java"
-authors: "Daniel Coutinho de Miranda; Marco Tulio Valente"
+authors:
+  - "Daniel Coutinho de Miranda"
+  - "Marco Tulio Valente"
 venue: "XXXIII Seminário Integrado de Software e Hardware (SEMISH)"
 year: 2006
 pages: "p.331-345"

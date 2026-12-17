@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Understanding Type Hints in Python Libraries and Frameworks: Early Insights"
-authors: "Thiago Roberto Magalhães, João Eduardo Montandon"
+authors:
+  - "Thiago Roberto Magalhães"
+  - "João Eduardo Montandon"
 venue: "34th IEEE/ACM International Conference on Program Comprehension (ICPC-ERA)"
 year: 2026
 pages: "1--5"

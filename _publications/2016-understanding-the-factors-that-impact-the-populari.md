@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Understanding the Factors that Impact the Popularity of GitHub Repositories"
-authors: "Hudson Borges, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Hudson Borges"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "32nd IEEE International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2016
 pages: "334--344"

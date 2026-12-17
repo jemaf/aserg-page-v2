@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Uncovering Causal Relationships between Software Metrics and Bugs"
-authors: "Cesar Couto, Christofer Silva, Marco Tulio Valente, Roberto Bigonha, Nicolas Anquetil"
+authors:
+  - "Cesar Couto"
+  - "Christofer Silva"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Nicolas Anquetil"
 venue: "16th European Conference on Software Maintenance and Reengineering (CSMR)"
 year: 2012
 pages: "223--232"

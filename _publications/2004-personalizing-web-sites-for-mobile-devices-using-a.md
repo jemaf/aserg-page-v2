@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Personalizing Web Sites for Mobile Devices using a Graphical User Interface"
-authors: "Leonardo Passos, Marco Tulio Valente"
+authors:
+  - "Leonardo Passos"
+  - "Marco Tulio Valente"
 venue: "4th International Conference on Web Engineering (ICWE)"
 year: 2004
 pages: "220--224"

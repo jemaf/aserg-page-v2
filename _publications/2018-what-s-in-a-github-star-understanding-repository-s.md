@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "What's in a GitHub Star? Understanding Repository Starring Practices in a Social Coding Platform"
-authors: "Hudson Silva, Marco Tulio Valente"
+authors:
+  - "Hudson Silva"
+  - "Marco Tulio Valente"
 venue: "Journal of Systems and Software"
 year: 2018
 pages: "112--129"

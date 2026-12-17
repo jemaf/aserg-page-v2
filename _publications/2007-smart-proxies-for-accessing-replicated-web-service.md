@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Smart Proxies for Accessing Replicated Web Services"
-authors: "Jose G. Ribeiro Junior, Glauber do Carmo, Marco Tulio Valente, Nabor C. Mendonca"
+authors:
+  - "Jose G. Ribeiro Junior"
+  - "Glauber do Carmo"
+  - "Marco Tulio Valente"
+  - "Nabor C. Mendonca"
 venue: "IEEE Distributed Systems Online"
 year: 2007
 pages: "1-10"

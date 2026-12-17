@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Minerando Código Comentado"
-authors: "Lucas Grijó; Andre Hora"
+authors:
+  - "Lucas Grijó"
+  - "Andre Hora"
 venue: "6th Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2018
 pages: "p.1-8"

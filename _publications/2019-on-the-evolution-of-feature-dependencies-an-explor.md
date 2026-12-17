@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "On the Evolution of Feature Dependencies: An Exploratory Study of Preprocessor-based Systems"
-authors: "Raiza Oliveira, Bruno Cafeo, Andre Hora"
+authors:
+  - "Raiza Oliveira"
+  - "Bruno Cafeo"
+  - "Andre Hora"
 venue: "13th International Workshop on Variability Modelling of Software-Intensive Systems (VAMOS)"
 year: 2019
 pages: "1--9"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Detecção de Violações Arquiteturais usando Histórico de Versões"
-authors: "Cristiano Maffort; Marco Tulio Valente; Mariza Bigonha"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
+  - "Mariza Bigonha"
 venue: "XI Simpósio Brasileiro de Qualidade de Software (SBQS)"
 year: 2012
 pages: "p.1-15"

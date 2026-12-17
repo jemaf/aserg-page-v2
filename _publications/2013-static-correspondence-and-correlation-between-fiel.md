@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Static correspondence and correlation between field defects and warnings reported by a bug finding tool"
-authors: "Cesar Couto, Joao Eduardo Montandon, Christofer Silva, Marco Tulio Valente"
+authors:
+  - "Cesar Couto"
+  - "Joao Eduardo Montandon"
+  - "Christofer Silva"
+  - "Marco Tulio Valente"
 venue: "Software Quality Journal"
 year: 2013
 pages: "241--257"

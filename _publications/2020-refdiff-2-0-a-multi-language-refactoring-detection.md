@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "RefDiff 2.0: A Multi-language Refactoring Detection Tool"
-authors: "Danilo Silva, Joao Paulo da Silva, Gustavo Santos, Ricardo Terra, Marco Tulio Valente"
+authors:
+  - "Danilo Silva"
+  - "Joao Paulo da Silva"
+  - "Gustavo Santos"
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "IEEE Transactions on Software Engineering"
 year: 2020
 pages: "1--17"

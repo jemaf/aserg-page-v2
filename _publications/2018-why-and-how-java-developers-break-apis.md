@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Why and How Java Developers Break APIs"
-authors: "Aline Brito, Laerte Xavier, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Laerte Xavier"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "25th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2018
 pages: "255--265"

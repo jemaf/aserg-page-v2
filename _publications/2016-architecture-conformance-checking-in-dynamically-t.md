@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Architecture Conformance Checking in Dynamically Typed Languages"
-authors: "Sergio Miranda, Elder Rodrigues, Marco Tulio Valente, Ricardo Terra"
+authors:
+  - "Sergio Miranda"
+  - "Elder Rodrigues"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
 venue: "Journal of Object Technology"
 year: 2016
 pages: "1--35"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Inferência de Tipos em Ruby: Uma Comparação entre Técnicas de Análise Estática e Dinâmica"
-authors: "Sergio Miranda; Marco Tulio Valente; Ricardo Terra"
+authors:
+  - "Sergio Miranda"
+  - "Marco Tulio Valente"
+  - "Ricardo Terra"
 venue: "4th Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2016
 pages: "p.1-8"

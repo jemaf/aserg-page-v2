@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Characteristics of Method Extractions in Java: A Large Scale Empirical Study"
-authors: "Andre Hora, Romain Robbes"
+authors:
+  - "Andre Hora"
+  - "Romain Robbes"
 venue: "Empirical Software Engineering"
 year: 2020
 pages: "1798–1833"

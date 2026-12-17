@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "BugMaps-Granger: A Tool for Visualizing and Predicting Bugs using Granger Causality Tests"
-authors: "Cesar Couto, Marco Tulio Valente, Pedro Pires, Andre Hora, Nicolas Anquetil, Roberto Bigonha"
+authors:
+  - "Cesar Couto"
+  - "Marco Tulio Valente"
+  - "Pedro Pires"
+  - "Andre Hora"
+  - "Nicolas Anquetil"
+  - "Roberto Bigonha"
 venue: "Journal of Software Engineering Research and Development"
 year: 2014
 pages: "1--12"

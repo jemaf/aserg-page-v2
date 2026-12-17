@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Property-based testing in Python: empirical insights"
-authors: "Isadora de Oliveira, Arthur Lisboa Corgozinho, Henrique Rocha, Marco Tulio Valente"
+authors:
+  - "Isadora de Oliveira"
+  - "Arthur Lisboa Corgozinho"
+  - "Henrique Rocha"
+  - "Marco Tulio Valente"
 venue: "Empirical Software Engineering"
 year: 2027
 pages: "30--65"

@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "On the Quality of AI-Generated Source Code Comments: A Comprehensive Evaluation"
-authors: "Ian Guelman, Arthur Gregorio Leal, Laerte Xavier, Marco Tulio Valente"
+authors:
+  - "Ian Guelman"
+  - "Arthur Gregorio Leal"
+  - "Laerte Xavier"
+  - "Marco Tulio Valente"
 venue: "1st International Workshop on AI for Software Quality Evaluation (AI-SQE)"
 year: 2026
 pages: "1--9"

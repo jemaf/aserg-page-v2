@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Heuristics for Discovering Architectural Violations"
-authors: "Cristiano Maffort, Marco Tulio Valente, Nicolas Anquetil, Andre Hora, Mariza Bigonha"
+authors:
+  - "Cristiano Maffort"
+  - "Marco Tulio Valente"
+  - "Nicolas Anquetil"
+  - "Andre Hora"
+  - "Mariza Bigonha"
 venue: "20th Working Conference on Reverse Engineering (WCRE)"
 year: 2013
 pages: "222--231"

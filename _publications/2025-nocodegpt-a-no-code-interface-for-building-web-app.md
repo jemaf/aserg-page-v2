@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "NoCodeGPT: A No-Code Interface for Building Web Apps With Language Models"
-authors: "Mauricio Monteiro, Bruno Castelo Branco, Samuel Silvestre, Guilherme Avelino, Marco Tulio Valente"
+authors:
+  - "Mauricio Monteiro"
+  - "Bruno Castelo Branco"
+  - "Samuel Silvestre"
+  - "Guilherme Avelino"
+  - "Marco Tulio Valente"
 venue: "Software: Practice and Experience"
 year: 2025
 pages: "1--17"

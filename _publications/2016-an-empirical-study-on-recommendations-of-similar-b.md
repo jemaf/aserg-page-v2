@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "An Empirical Study on Recommendations of Similar Bugs"
-authors: "Henrique Rocha, Marco Tulio Valente, Humberto Marques-Neto, Gail Murphy"
+authors:
+  - "Henrique Rocha"
+  - "Marco Tulio Valente"
+  - "Humberto Marques-Neto"
+  - "Gail Murphy"
 venue: "23rd International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2016
 pages: "46--56"

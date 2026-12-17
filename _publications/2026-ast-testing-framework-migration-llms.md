@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Testing Framework Migration with Large Language Models"
-authors: "Altino Alves, João Eduardo Montandon, Andre Hora"
+authors:
+  - "Altino Alves"
+  - "João Eduardo Montandon"
+  - "Andre Hora"
 venue: "7th ACM/IEEE International Conference on Automation of Software Test (AST)"
 year: 2026
 pages: "1--12"

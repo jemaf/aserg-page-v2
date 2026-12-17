@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "PromiseAwait: A Dataset of JavaScript Migrations from Promises to Async/Await"
-authors: "Rafael Araujo Magesty, João Eduardo Montandon"
+authors:
+  - "Rafael Araujo Magesty"
+  - "João Eduardo Montandon"
 venue: "IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering (FORGE)"
 year: 2026
 pages: "1--5"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Statically Identifying Class Dependencies In Legacy JavaScript Systems: First Results"
-authors: "Leonardo Humberto Silva, Marco Tulio Valente, Alexandre Bergel"
+authors:
+  - "Leonardo Humberto Silva"
+  - "Marco Tulio Valente"
+  - "Alexandre Bergel"
 venue: "24th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2017
 pages: "427--431"

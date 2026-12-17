@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "DCL 2.0: Modular and Reusable Specification of Architectural Constraints"
-authors: "Henrique Rocha, Rafael Durelli, Ricardo Terra, Sandalo Bessa, Marco Tulio Valente"
+authors:
+  - "Henrique Rocha"
+  - "Rafael Durelli"
+  - "Ricardo Terra"
+  - "Sandalo Bessa"
+  - "Marco Tulio Valente"
 venue: "Journal of the Brazilian Computer Society"
 year: 2017
 pages: "12:1--12:25"

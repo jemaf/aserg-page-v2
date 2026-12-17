@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "A Flexible and Extensible Component-Oriented Middleware for Creating Context-Aware Applications"
-authors: "Daniel Miranda, Marco Tulio Valente"
+authors:
+  - "Daniel Miranda"
+  - "Marco Tulio Valente"
 venue: "3rd IEEE International Conference on Pervasive Services (ICPS)"
 year: 2006
 pages: "183--192"

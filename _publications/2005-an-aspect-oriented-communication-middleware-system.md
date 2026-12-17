@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "An Aspect-Oriented Communication Middleware System"
-authors: "Marco Tulio Valente, Fabio Tirelo, Diana Leao, Rodrigo Palhares"
+authors:
+  - "Marco Tulio Valente"
+  - "Fabio Tirelo"
+  - "Diana Leao"
+  - "Rodrigo Palhares"
 venue: "7th International Symposium on Distributed Objects and Applications (DOA)"
 year: 2005
 pages: "1115-1132"

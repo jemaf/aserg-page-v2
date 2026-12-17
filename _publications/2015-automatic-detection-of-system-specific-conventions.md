@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Automatic Detection of System-Specific Conventions Unknown to Developers"
-authors: "Andre Hora, Nicolas Anquetil, Anne Etien, Stephane Ducasse, Marco Tulio Valente"
+authors:
+  - "Andre Hora"
+  - "Nicolas Anquetil"
+  - "Anne Etien"
+  - "Stephane Ducasse"
+  - "Marco Tulio Valente"
 venue: "Journal of Systems and Software"
 year: 2015
 pages: "192--204"

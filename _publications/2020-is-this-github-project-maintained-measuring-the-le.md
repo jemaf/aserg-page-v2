@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Is this GitHub Project Maintained? Measuring the Level of Maintenance Activity of Open-Source Projects"
-authors: "Jailton Coelho, Marco Tulio Valente, Luciano Milen, Luciana L. Silva"
+authors:
+  - "Jailton Coelho"
+  - "Marco Tulio Valente"
+  - "Luciano Milen"
+  - "Luciana L. Silva"
 venue: "Information and Software Technology"
 year: 2020
 pages: "1--35"

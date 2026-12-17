@@ -1,7 +1,14 @@
 ---
 layout: publication
 title: "Mining the impact of evolution categories on object-oriented metrics"
-authors: "Henrique Rocha, Cesar Couto, Cristiano Maffort, Rogel Garcia, Clarisse Simoes, Leonardo Passos, Marco Tulio Valente"
+authors:
+  - "Henrique Rocha"
+  - "Cesar Couto"
+  - "Cristiano Maffort"
+  - "Rogel Garcia"
+  - "Clarisse Simoes"
+  - "Leonardo Passos"
+  - "Marco Tulio Valente"
 venue: "Software Quality Journal"
 year: 2013
 pages: "529-549"

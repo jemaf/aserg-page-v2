@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "COMETS: A Dataset for Empirical Research on Software Evolution using Source Code Metrics and Time Series Analysis"
-authors: "Cesar Couto, Cristiano Maffort, Rogel Garcia, Marco Tulio Valente"
+authors:
+  - "Cesar Couto"
+  - "Cristiano Maffort"
+  - "Rogel Garcia"
+  - "Marco Tulio Valente"
 venue: "ACM SIGSOFT Software Engineering Notes"
 year: 2013
 pages: "1--3"

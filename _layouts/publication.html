@@ -6,7 +6,7 @@ layout: default
   <h1>{{ page.title }}</h1>
   
   <div class="publication-meta">
-    <p><strong>Authors:</strong> {{ page.authors }}</p>
+    <p><strong>Authors:</strong> {{ page.authors | join: ", " }}</p>
     <p><strong>Venue:</strong> {{ page.venue }}</p>
     <p><strong>Year:</strong> {{ page.year }}</p>
     <p><strong>Pages:</strong> {{ page.pages }}</p>

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Extracting Software Product Lines: A Case Study Using Conditional Compilation"
-authors: "Marcus Vinicius Couto, Marco Tulio Valente, Eduardo Figueiredo"
+authors:
+  - "Marcus Vinicius Couto"
+  - "Marco Tulio Valente"
+  - "Eduardo Figueiredo"
 venue: "15th European Conference on Software Maintenance and Reengineering (CSMR)"
 year: 2011
 pages: "191--200"

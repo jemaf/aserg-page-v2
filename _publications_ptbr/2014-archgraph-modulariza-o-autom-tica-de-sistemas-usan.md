@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "ArchGraph: Modularização Automática de Sistemas Usando Clusterização de Grafos de Dependência"
-authors: "Guilherme Avelino; Marco Tulio Valente"
+authors:
+  - "Guilherme Avelino"
+  - "Marco Tulio Valente"
 venue: "2nd Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2014
 pages: "p.1-8"

@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "Excluding Code from Test Coverage: Practices, Motivations, and Impact"
-authors: "Andre Hora"
+authors:
+  - "Andre Hora"
 venue: "Empirical Software Engineering"
 year: 2023
 pages: "1--36"

@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Controlando a Evolução de Sistemas Orientados por Aspectos por meio de Aspect-Aware Interfaces"
-authors: "Leonardo Humberto Guimarães Silva; Marco Tulio Valente"
+authors:
+  - "Leonardo Humberto Guimarães Silva"
+  - "Marco Tulio Valente"
 venue: "I Latin American Workshop on Aspect-Oriented Software Development (LA-WASP)"
 year: 2007
 pages: "p.81-92"

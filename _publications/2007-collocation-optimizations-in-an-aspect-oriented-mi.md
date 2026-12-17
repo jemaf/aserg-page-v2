@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Collocation Optimizations in an Aspect-Oriented Middleware System"
-authors: "Marco Tulio Valente, Rodrigo Palhares"
+authors:
+  - "Marco Tulio Valente"
+  - "Rodrigo Palhares"
 venue: "Journal of Systems and Software"
 year: 2007
 pages: "1659-1666"

@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "APIEvolutionMiner: Keeping API Evolution under Control"
-authors: "Andre Hora, Anne Etien, Nicolas Anquetil, Stephane Ducasse, Marco Tulio Valente"
+authors:
+  - "Andre Hora"
+  - "Anne Etien"
+  - "Nicolas Anquetil"
+  - "Stephane Ducasse"
+  - "Marco Tulio Valente"
 venue: "IEEE Conference on Software Maintenance, Reengineering and Reverse Engineering (CSMR-WCRE), Tool Demonstration Track"
 year: 2014
 pages: "420--424"

@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Conformação e Recuperação de Arquiteturas de Software"
-authors: "Ricardo Terra; Marco Tulio Valente"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "Mini-curso apresentado no I Congresso Brasileiro de Software: Teoria e Prática"
 year: 2010
 pages: ""

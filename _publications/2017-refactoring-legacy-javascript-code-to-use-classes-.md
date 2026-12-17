@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Refactoring Legacy JavaScript Code to Use Classes: The Good, The Bad and The Ugly"
-authors: "Leonardo Humberto Silva, Marco Tulio Valente, Alexandre Bergel"
+authors:
+  - "Leonardo Humberto Silva"
+  - "Marco Tulio Valente"
+  - "Alexandre Bergel"
 venue: "16th International Conference on Software Reuse (ICSR)"
 year: 2017
 pages: "155--171"

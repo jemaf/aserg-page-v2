@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "On the (Un-)Adoption of JavaScript Front-end Frameworks"
-authors: "Fabio Ferreira, Hudson Borges, Marco Tulio Valente"
+authors:
+  - "Fabio Ferreira"
+  - "Hudson Borges"
+  - "Marco Tulio Valente"
 venue: ""
 year: 2022
 pages: ""

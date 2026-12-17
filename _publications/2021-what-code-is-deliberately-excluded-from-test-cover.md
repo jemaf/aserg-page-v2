@@ -1,7 +1,8 @@
 ---
 layout: publication
 title: "What Code Is Deliberately Excluded from Test Coverage and Why?"
-authors: "Andre Hora"
+authors:
+  - "Andre Hora"
 venue: "18th IEEE/ACM International Conference on Mining Software Repositories (MSR)"
 year: 2021
 pages: "392-402"

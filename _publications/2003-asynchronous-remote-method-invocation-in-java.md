@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Asynchronous Remote Method Invocation in Java"
-authors: "Wendell Taveira, Marco Tulio Valente, Mariza Bigonha, Roberto Bigonha"
+authors:
+  - "Wendell Taveira"
+  - "Marco Tulio Valente"
+  - "Mariza Bigonha"
+  - "Roberto Bigonha"
 venue: "Journal of Universal Computer Science"
 year: 2003
 pages: "761--775"

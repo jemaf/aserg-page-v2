@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Validating Metric Thresholds with Developers: an Early Result"
-authors: "Paloma Oliveira, Marco Tulio Valente, Alexandre Bergel, Alexander Serebrenik"
+authors:
+  - "Paloma Oliveira"
+  - "Marco Tulio Valente"
+  - "Alexandre Bergel"
+  - "Alexander Serebrenik"
 venue: "31st IEEE International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2015
 pages: "546--550"

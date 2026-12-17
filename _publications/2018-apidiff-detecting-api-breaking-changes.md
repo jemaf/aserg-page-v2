@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "APIDiff: Detecting API Breaking Changes"
-authors: "Aline Brito, Laerte Xavier, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Laerte Xavier"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "25th International Conference on Software Analysis, Evolution and Reengineering (SANER), Tool Track"
 year: 2018
 pages: "507--511"

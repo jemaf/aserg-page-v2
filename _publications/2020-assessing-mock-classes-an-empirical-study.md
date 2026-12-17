@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Assessing Mock Classes: An Empirical Study"
-authors: "Gustavo Pereira, Andre Hora"
+authors:
+  - "Gustavo Pereira"
+  - "Andre Hora"
 venue: "IEEE International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2020
 pages: "1--11"

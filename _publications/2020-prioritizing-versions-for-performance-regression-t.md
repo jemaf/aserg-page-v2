@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Prioritizing versions for performance regression testing: The Pharo case"
-authors: "Juan Pablo Sandoval Alcocer, Alexandre Bergel, Marco Tulio Valente"
+authors:
+  - "Juan Pablo Sandoval Alcocer"
+  - "Alexandre Bergel"
+  - "Marco Tulio Valente"
 venue: "Science of Computer Programming"
 year: 2020
 pages: "1--25"

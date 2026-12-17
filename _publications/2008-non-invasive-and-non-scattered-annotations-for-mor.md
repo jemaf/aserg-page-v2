@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Non-invasive and Non-scattered Annotations for More Robust Pointcuts"
-authors: "Leonardo Humberto Guimaraes Silva, Samuel Domingues, Marco Tulio Valente"
+authors:
+  - "Leonardo Humberto Guimaraes Silva"
+  - "Samuel Domingues"
+  - "Marco Tulio Valente"
 venue: "24th IEEE International Conference on Software Maintenance (ICSM)"
 year: 2008
 pages: "67--76"

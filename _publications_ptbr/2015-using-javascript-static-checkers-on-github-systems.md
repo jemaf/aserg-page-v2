@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Using JavaScript Static Checkers on GitHub Systems: A First Evaluation"
-authors: "Adriano Lages dos Santos; Marco Tulio Valente; Eduardo Figueiredo"
+authors:
+  - "Adriano Lages dos Santos"
+  - "Marco Tulio Valente"
+  - "Eduardo Figueiredo"
 venue: "3rd Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2015
 pages: "p.33-40"

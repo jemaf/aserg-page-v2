@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Uma Caracterização em Larga Escala da Arquitetura de Sistemas Docker"
-authors: "Lucas Monteiro; Laerte Xavier; Marco Tulio Valente"
+authors:
+  - "Lucas Monteiro"
+  - "Laerte Xavier"
+  - "Marco Tulio Valente"
 venue: "5th Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2017
 pages: "p.1-8"

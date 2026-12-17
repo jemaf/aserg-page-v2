@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Guidelines for Enabling the Extraction of Aspects from Existing Object-Oriented Code"
-authors: "Marcelo Nassau, Samuel Oliveira, Marco Tulio Valente"
+authors:
+  - "Marcelo Nassau"
+  - "Samuel Oliveira"
+  - "Marco Tulio Valente"
 venue: "Journal of Object Technology"
 year: 2009
 pages: "1-19"

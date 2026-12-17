@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Software Engineering Meets Deep Learning: A Mapping Study"
-authors: "Fabio Ferreira, Luciana Lourdes Silva, Marco Tulio Valente"
+authors:
+  - "Fabio Ferreira"
+  - "Luciana Lourdes Silva"
+  - "Marco Tulio Valente"
 venue: "36th ACM/SIGAPP Symposium on Applied Computing (SAC), Software Engineering Track"
 year: 2021
 pages: "1--8"

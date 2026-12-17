@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "Análise Comparativa do Código Gerado por Compiladores Java e C++"
-authors: "Ricardo Terra; Jussara Almeira; Roberto Bigonha; Marco Tulio Valente"
+authors:
+  - "Ricardo Terra"
+  - "Jussara Almeira"
+  - "Roberto Bigonha"
+  - "Marco Tulio Valente"
 venue: "XIV Simpósio Brasileiro de Linguagens de Programação (SBLP)"
 year: 2010
 pages: "p.69-82"

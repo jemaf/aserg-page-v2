@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "How do Developers React to API Evolution? A Large-Scale Empirical Study"
-authors: "Andre Hora, Romain Robbes, Marco Tulio Valente, Nicolas Anquetil, Anne Etien, Stephane Ducasse"
+authors:
+  - "Andre Hora"
+  - "Romain Robbes"
+  - "Marco Tulio Valente"
+  - "Nicolas Anquetil"
+  - "Anne Etien"
+  - "Stephane Ducasse"
 venue: "Software Quality Journal"
 year: 2018
 pages: "161--191"

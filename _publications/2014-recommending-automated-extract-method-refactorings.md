@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Recommending Automated Extract Method Refactorings"
-authors: "Danilo Silva, Ricardo Terra, Marco Tulio Valente"
+authors:
+  - "Danilo Silva"
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "22nd IEEE International Conference on Program Comprehension (ICPC)"
 year: 2014
 pages: "146--156"

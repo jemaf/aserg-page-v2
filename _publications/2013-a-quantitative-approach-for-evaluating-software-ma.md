@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "A Quantitative Approach for Evaluating Software Maintenance Services"
-authors: "Gladston Junio Aparecido, Humberto Marques-Neto, Marco Tulio Valente"
+authors:
+  - "Gladston Junio Aparecido"
+  - "Humberto Marques-Neto"
+  - "Marco Tulio Valente"
 venue: "28th Symposium on Applied Computing (SAC), Software Engineering Track"
 year: 2013
 pages: "1068--1073"

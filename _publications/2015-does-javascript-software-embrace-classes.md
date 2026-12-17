@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Does Javascript Software Embrace Classes?"
-authors: "Leonardo Silva, Miguel Ramos, Marco Tulio Valente, Nicolas Anquetil, Alexandre Bergel"
+authors:
+  - "Leonardo Silva"
+  - "Miguel Ramos"
+  - "Marco Tulio Valente"
+  - "Nicolas Anquetil"
+  - "Alexandre Bergel"
 venue: "22nd International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2015
 pages: "73--82"

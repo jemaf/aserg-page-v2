@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Co-change Clusters: Extraction and Application on Assessing Software Modularity"
-authors: "Luciana Silva, Marco Tulio Valente, Marcelo Maia"
+authors:
+  - "Luciana Silva"
+  - "Marco Tulio Valente"
+  - "Marcelo Maia"
 venue: "Transactions on Aspect-Oriented Software Development XII"
 year: 2015
 pages: "96--131"

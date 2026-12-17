@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Estimativa de Métricas de Separação de Interesses em Processos de Refatoração para Extração de Aspectos"
-authors: "César Francisco de Moura Couto; Jaqueline Faria; Marco Tulio Valente"
+authors:
+  - "César Francisco de Moura Couto"
+  - "Jaqueline Faria"
+  - "Marco Tulio Valente"
 venue: "VI Workshop de Manutenção de Software Moderna (WMSWM)"
 year: 2009
 pages: "p.1-8"

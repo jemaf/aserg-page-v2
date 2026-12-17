@@ -1,7 +1,9 @@
 ---
 layout: publication
 title: "Why Modern Open Source Projects Fail"
-authors: "Jailton Coelho, Marco Tulio Valente"
+authors:
+  - "Jailton Coelho"
+  - "Marco Tulio Valente"
 venue: "25th International Symposium on the Foundations of Software Engineering (FSE)"
 year: 2017
 pages: "186--196"

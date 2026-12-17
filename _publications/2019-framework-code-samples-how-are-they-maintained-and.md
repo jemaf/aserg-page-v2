@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Framework Code Samples: How Are They Maintained and Used by Developers?"
-authors: "Gabriel Menezes, Bruno Cafeo, Andre Hora"
+authors:
+  - "Gabriel Menezes"
+  - "Bruno Cafeo"
+  - "Andre Hora"
 venue: "13th International Symposium on Empirical Software Engineering and Measurement(ESEM)"
 year: 2019
 pages: "1--11"

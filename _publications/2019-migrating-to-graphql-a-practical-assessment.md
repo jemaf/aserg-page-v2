@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Migrating to GraphQL: A Practical Assessment"
-authors: "Gleison Brito, Thais Mombach, Marco Tulio Valente"
+authors:
+  - "Gleison Brito"
+  - "Thais Mombach"
+  - "Marco Tulio Valente"
 venue: "26th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
 year: 2019
 pages: "140--150"

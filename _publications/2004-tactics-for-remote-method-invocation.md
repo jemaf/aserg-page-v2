@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "Tactics for Remote Method Invocation"
-authors: "Fernando Pereira, Marco Tulio Valente, Wagner Pires, Roberto Bigonha, Mariza Bigonha"
+authors:
+  - "Fernando Pereira"
+  - "Marco Tulio Valente"
+  - "Wagner Pires"
+  - "Roberto Bigonha"
+  - "Mariza Bigonha"
 venue: "Journal of Universal Computer Science"
 year: 2004
 pages: "824-842"

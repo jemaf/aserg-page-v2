@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "A Comparison of Three Algorithms for Computing Truck Factors"
-authors: "Mivian Ferreira, Marco Tulio Valente, Kecia Ferreira"
+authors:
+  - "Mivian Ferreira"
+  - "Marco Tulio Valente"
+  - "Kecia Ferreira"
 venue: "25th International Conference on Program Comprehension (ICPC)"
 year: 2017
 pages: "207--217"

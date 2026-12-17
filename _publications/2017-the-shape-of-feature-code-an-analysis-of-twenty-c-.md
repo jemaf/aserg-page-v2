@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "The Shape of Feature Code: An Analysis of Twenty C-Preprocessor-Based Systems"
-authors: "Rodrigo Queiroz, Leonardo Passos, Marco Tulio Valente, Claus Hunsen, Sven Apel, Krzysztof Czarnecki"
+authors:
+  - "Rodrigo Queiroz"
+  - "Leonardo Passos"
+  - "Marco Tulio Valente"
+  - "Claus Hunsen"
+  - "Sven Apel"
+  - "Krzysztof Czarnecki"
 venue: "Journal on Software and Systems Modeling"
 year: 2017
 pages: "77--96"

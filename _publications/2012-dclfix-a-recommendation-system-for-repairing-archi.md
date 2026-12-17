@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "DCLfix: A Recommendation System for Repairing Architectural Violations"
-authors: "Ricardo Terra, Marco Tulio Valente, Roberto Bigonha, Krzysztof Czarnecki"
+authors:
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
+  - "Roberto Bigonha"
+  - "Krzysztof Czarnecki"
 venue: "3rd Brazilian Conference on Software: Theory and Practice (CBSoft), Tools Demonstration Track"
 year: 2012
 pages: "63--68"

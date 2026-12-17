@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "JMove: Seus Métodos em Classes Apropriadas"
-authors: "Vitor Sales; Ricardo Terra; Luis Miranda; Marco Tulio Valente"
+authors:
+  - "Vitor Sales"
+  - "Ricardo Terra"
+  - "Luis Miranda"
+  - "Marco Tulio Valente"
 venue: "IV Congresso Brasileiro de Software: Teoria e Prática (Sessão de Ferramentas)"
 year: 2013
 pages: "p.1-6"

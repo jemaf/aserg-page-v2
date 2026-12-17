@@ -1,7 +1,14 @@
 ---
 layout: publication
 title: "Feature location benchmark with ArgoUML SPL"
-authors: "Jabier Martinez, Nicolas Ordonez, Xhevahire Ternava, Tewfik Ziadi, Jairo Aponte, Eduardo Figueiredo, Marco Tulio Valente"
+authors:
+  - "Jabier Martinez"
+  - "Nicolas Ordonez"
+  - "Xhevahire Ternava"
+  - "Tewfik Ziadi"
+  - "Jairo Aponte"
+  - "Eduardo Figueiredo"
+  - "Marco Tulio Valente"
 venue: "22nd International Systems and Software Product Line Conference (SPLC), Challenge Track"
 year: 2018
 pages: "257-263"

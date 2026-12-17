@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "DABCheck: Um Plugin para Detecção de Mudanças Disruptivas em Argumentos-Padrão de Bibliotecas Python"
-authors: "Gabriel Lima Barros, João Vítor Bicalho, João Eduardo Montandon"
+authors:
+  - "Gabriel Lima Barros"
+  - "João Vítor Bicalho"
+  - "João Eduardo Montandon"
 venue: "Simpósio Brasileiro de Engenharia de Software (SBES)"
 year: 2025
 pages: "1--10"

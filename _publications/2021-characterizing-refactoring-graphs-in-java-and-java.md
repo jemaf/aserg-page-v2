@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Characterizing Refactoring Graphs in Java and JavaScript Projects"
-authors: "Aline Brito, Andre Hora, Marco Tulio Valente"
+authors:
+  - "Aline Brito"
+  - "Andre Hora"
+  - "Marco Tulio Valente"
 venue: "Empirical Software Engineering"
 year: 2021
 pages: "1--43"

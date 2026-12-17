@@ -1,7 +1,11 @@
 ---
 layout: publication
 title: "On the Benefits of Quantification in AspectJ Systems"
-authors: "Marco Tulio Valente, Cesar Couto, Jaqueline Faria, Sergio Soares"
+authors:
+  - "Marco Tulio Valente"
+  - "Cesar Couto"
+  - "Jaqueline Faria"
+  - "Sergio Soares"
 venue: "Journal of the Brazilian Computer Society"
 year: 2010
 pages: "133--146"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "CoreLime: a Coordination Model for Mobile Agents"
-authors: "Bogdan Carbunar, Marco Tulio Valente, Jan Vitek"
+authors:
+  - "Bogdan Carbunar"
+  - "Marco Tulio Valente"
+  - "Jan Vitek"
 venue: "Electronic Notes in Theoretical Computer Science"
 year: 2001
 pages: "17-34"

@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Using Copilot Agent Mode to Automate Library Migration: A Quantitative Assessment"
-authors: "Aylton Almeida, Laerte Xavier, Marco Tulio Valente"
+authors:
+  - "Aylton Almeida"
+  - "Laerte Xavier"
+  - "Marco Tulio Valente"
 venue: "1st International Workshop on Agentic Engineering"
 year: 2026
 pages: "1--5"

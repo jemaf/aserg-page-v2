@@ -1,7 +1,12 @@
 ---
 layout: publication
 title: "A Loosely Coupled Aspect Language for SOA Applications"
-authors: "Nabor Mendonca, Clayton Silva, Ian Maia, Maria Andreia Rodrigues, Marco Tulio Valente"
+authors:
+  - "Nabor Mendonca"
+  - "Clayton Silva"
+  - "Ian Maia"
+  - "Maria Andreia Rodrigues"
+  - "Marco Tulio Valente"
 venue: "International Journal of Software Engineering and Knowledge Engineering (IJSEKE)"
 year: 2008
 pages: "243--262"

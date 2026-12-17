@@ -1,7 +1,13 @@
 ---
 layout: publication
 title: "What Skills do IT Companies look for in New Developers? A Study with Stack Overflow Jobs"
-authors: "João Eduardo Montandon, Cristiano Politowski, Luciana Lourdes Silva, Marco Tulio Valente, Fabio Petrillo, Yann-Gaël Guéhéneuc"
+authors:
+  - "João Eduardo Montandon"
+  - "Cristiano Politowski"
+  - "Luciana Lourdes Silva"
+  - "Marco Tulio Valente"
+  - "Fabio Petrillo"
+  - "Yann-Gaël Guéhéneuc"
 venue: "Information and Software Technology"
 year: 2020
 pages: "1--6"

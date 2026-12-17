@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Coordination and Mobility in CoreLime"
-authors: "Bogdan Carbunar, Marco Tulio Valente, Jan Vitek"
+authors:
+  - "Bogdan Carbunar"
+  - "Marco Tulio Valente"
+  - "Jan Vitek"
 venue: "Mathematical Structures in Computer Science"
 year: 2004
 pages: "397--419"

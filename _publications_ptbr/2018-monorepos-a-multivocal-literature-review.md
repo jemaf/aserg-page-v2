@@ -1,7 +1,10 @@
 ---
 layout: publication
 title: "Monorepos: A Multivocal Literature Review"
-authors: "Gleison Brito; Ricardo Terra; Marco Tulio Valente"
+authors:
+  - "Gleison Brito"
+  - "Ricardo Terra"
+  - "Marco Tulio Valente"
 venue: "6th Brazilian Workshop on Software Visualization, Evolution and Maintenance (VEM)"
 year: 2018
 pages: "p.1-8"
