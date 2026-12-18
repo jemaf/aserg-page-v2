@@ -1,0 +1,15 @@
+# Default icons for the profile links on author pages.
+# Keys are the lowercase label of a profile entry (or homepage, dblp, lattes, csindexbr).
+# A person can override any of them with an `icons:` map in their own index.md, e.g.
+#   icons:
+#     github: "fa-solid fa-code-branch"
+homepage: "fa-solid fa-house"
+dblp: "ai ai-dblp"
+lattes: "fa-solid fa-file-lines"
+csindexbr: "fa-solid fa-chart-simple"
+github: "fa-brands fa-github"
+google scholar: "ai ai-google-scholar"
+orcid: "ai ai-orcid"
+researchgate: "ai ai-researchgate"
+linkedin: "fa-brands fa-linkedin"
+x: "fa-brands fa-x-twitter"

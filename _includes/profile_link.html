@@ -1,0 +1,1 @@
+{% assign icon = page.icons[include.key] | default: site.data.profile_icons[include.key] %}<li><a href="{{ include.url }}" target="_blank" title="{{ include.label }}" aria-label="{{ include.label }}"><i class="{{ icon }}"></i></a></li>

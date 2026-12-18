@@ -7,22 +7,59 @@ title: Members
 
 <h2>Faculty</h2>
 
-<div class="faculty-grid">
-{% assign sorted_authors = site.pages | where_exp: "x", "x.layout == 'author'" | sort: "author_name" %}
-{% for author in sorted_authors %}{% if author.role == "faculty" %}
-  <div class="faculty-card">
-    <img class="member-photo" src="{{ author.url | relative_url }}profile.jpg" alt="{{ author.author_name }}" onerror="this.onerror=null;this.src='{{ '/assets/images/member-placeholder.svg' | relative_url }}'" />
-    <a class="faculty-name" href="{{ author.url | relative_url }}">{{ author.author_name }}</a>
-    {% if author.position %}<span class="role-badge">{{ author.position }}</span>{% endif %}
-    <div class="profile-links">
-      {% if author.homepage %}<a href="{{ author.homepage }}">Homepage</a>{% endif %}
-      {% if author.dblp %}<a href="{{ author.dblp }}">DBLP</a>{% endif %}
-      {% if author.lattes %}<a href="{{ author.lattes }}">Lattes</a>{% endif %}
-      {% if author.csindexbr %}<a href="{{ author.csindexbr }}">CSIndexbr</a>{% endif %}
-    </div>
-  </div>
-{% endif %}{% endfor %}
+<div class="member-grid">
+{% assign all_authors = site.pages | where_exp: "x", "x.layout == 'author'" | sort: "author_name" %}
+{% assign coordinators = all_authors | where_exp: "x", "x.role == 'faculty'" | where_exp: "x", "x.position == 'Coordinator'" %}
+{% assign other_faculty = all_authors | where_exp: "x", "x.role == 'faculty'" | where_exp: "x", "x.position != 'Coordinator'" %}
+{% assign faculty_list = coordinators | concat: other_faculty %}
+{% for author in faculty_list %}
+  {% include member_card.html member=author %}
+{% endfor %}
 </div>
+
+{% assign group_postdoc = all_authors | where_exp: "x", "x.role == 'postdoc'" %}
+{% if group_postdoc.size > 0 %}
+<h2>Post-docs</h2>
+
+<div class="member-grid">
+{% for author in group_postdoc %}
+  {% include member_card.html member=author %}
+{% endfor %}
+</div>
+{% endif %}
+
+{% assign group_phd = all_authors | where_exp: "x", "x.role == 'phd'" %}
+{% if group_phd.size > 0 %}
+<h2>PhD students</h2>
+
+<div class="member-grid">
+{% for author in group_phd %}
+  {% include member_card.html member=author %}
+{% endfor %}
+</div>
+{% endif %}
+
+{% assign group_msc = all_authors | where_exp: "x", "x.role == 'msc'" %}
+{% if group_msc.size > 0 %}
+<h2>MSc students</h2>
+
+<div class="member-grid">
+{% for author in group_msc %}
+  {% include member_card.html member=author %}
+{% endfor %}
+</div>
+{% endif %}
+
+{% assign group_undergrad = all_authors | where_exp: "x", "x.role == 'undergrad'" %}
+{% if group_undergrad.size > 0 %}
+<h2>Undergraduate students</h2>
+
+<div class="member-grid">
+{% for author in group_undergrad %}
+  {% include member_card.html member=author %}
+{% endfor %}
+</div>
+{% endif %}
 
 <h2>Alumni</h2>
 
@@ -31,7 +68,7 @@ title: Members
 {% assign theses_newest_first = site.theses | sort: "year" | reverse %}
 {% for t in theses_newest_first %}
   {% assign author = site.pages | where_exp: "x", "x.layout == 'author'" | where_exp: "x", "x.author_name == t.author or x.aliases contains t.author" | first %}
-  {% if author %}{% if author.role != "faculty" %}{% unless seen contains author.author_name %}
+  {% if author %}{% if author.role != "faculty" and author.role != "postdoc" and author.role != "phd" and author.role != "msc" and author.role != "undergrad" %}{% unless seen contains author.author_name %}
     {% assign seen = seen | push: author.author_name %}
     {% assign names = author.aliases | push: author.author_name %}
     {% assign mine = "" | split: "" %}

@@ -8,11 +8,18 @@ layout: default
 {% for p in all_pubs %}{% for n in names %}{% if p.authors contains n %}{% assign mine = mine | push: p %}{% break %}{% endif %}{% endfor %}{% endfor %}
 
 <div class="author">
-  {% if page.profiles %}
-  <ul class="profile-menu">
-    {% for profile in page.profiles %}<li><a href="{{ profile.url }}" target="_blank">{{ profile.label }}</a></li>{% endfor %}
-  </ul>
-  {% endif %}
+  <div class="author-header">
+    <img class="author-photo" src="{{ page.url | relative_url }}profile.jpg" alt="{{ page.author_name }}" onerror="this.onerror=null;this.src='{{ '/assets/images/member-placeholder.svg' | relative_url }}'" />
+    {% if page.profiles or page.homepage or page.dblp or page.lattes or page.csindexbr %}
+    <ul class="profile-menu">
+      {% if page.homepage %}{% include profile_link.html url=page.homepage label="Homepage" key="homepage" %}{% endif %}
+      {% if page.dblp %}{% include profile_link.html url=page.dblp label="DBLP" key="dblp" %}{% endif %}
+      {% if page.lattes %}{% include profile_link.html url=page.lattes label="Lattes CV" key="lattes" %}{% endif %}
+      {% if page.csindexbr %}{% include profile_link.html url=page.csindexbr label="CSIndexbr" key="csindexbr" %}{% endif %}
+      {% for profile in page.profiles %}{% assign profile_key = profile.label | downcase %}{% include profile_link.html url=profile.url label=profile.label key=profile_key %}{% endfor %}
+    </ul>
+    {% endif %}
+  </div>
   <div class="author-bio">
     {{ content }}
   </div>

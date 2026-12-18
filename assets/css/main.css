@@ -1482,34 +1482,36 @@ a.author-link:active {
 #content .members-page h2 {
 	margin-top: 28px;
 }
-#content .faculty-grid {
+#content .member-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 16px;
 	margin: 12px 0 8px 0;
 }
-#content .faculty-card {
+#content .member-card {
 	display: flex;
 	flex-direction: column;
+	align-items: center;
+	text-align: center;
 	border: 1px solid #e7e7e7;
 	border-radius: 6px;
 	padding: 14px 18px;
 	background: #fafafa;
 	box-sizing: border-box;
 }
-#content .faculty-card .faculty-name {
+#content .member-card .member-name {
 	display: block;
 	font-size: 16px;
 	font-weight: bold;
 	color: #222;
 	text-decoration: none;
 }
-#content .faculty-card .faculty-name:hover {
+#content .member-card .member-name:hover {
 	color: #ff4b33;
 }
-#content .faculty-card .role-badge {
+#content .member-card .role-badge {
 	display: inline-block;
-	align-self: flex-start;
+	align-self: center;
 	margin-top: 6px;
 	font-size: 11px;
 	line-height: 16px;
@@ -1520,23 +1522,26 @@ a.author-link:active {
 	border-radius: 3px;
 	padding: 2px 6px;
 }
-#content .faculty-card .profile-links {
+#content .member-card .member-links {
 	margin-top: auto;
+	text-align: center;
 	padding-top: 10px;
 	font-size: 12px;
 }
-#content .faculty-card .profile-links a {
+#content .member-card .member-links a {
 	margin-right: 10px;
 }
 #content .alumni-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 16px;
 	margin: 12px 0 24px 0;
 }
 #content .alumni-card {
 	display: flex;
 	flex-direction: column;
+	align-items: center;
+	text-align: center;
 	border: 1px solid #e7e7e7;
 	border-radius: 6px;
 	padding: 12px 16px;
@@ -1558,6 +1563,7 @@ a.author-link:active {
 #content .alumni-card .thesis-badges {
 	display: flex;
 	flex-wrap: wrap;
+	justify-content: center;
 	gap: 6px;
 	margin-top: 8px;
 }
@@ -1589,11 +1595,11 @@ a.author-link:active {
 	border-color: #ff4b33;
 }
 
-/* Author page: profile menu, honors board */
+/* Author page: profile menu (styled like the site menu bar), honors board */
 #content ul.profile-menu {
 	display: flex;
 	flex-wrap: wrap;
-	gap: 8px;
+	gap: 10px;
 	list-style: none;
 	margin: 4px 0 20px 0;
 	padding: 0;
@@ -1601,20 +1607,25 @@ a.author-link:active {
 #content ul.profile-menu li {
 	margin: 0;
 	padding: 0;
+	float: none;
 }
 #content ul.profile-menu li a:link,
 #content ul.profile-menu li a:visited {
-	display: inline-block;
-	padding: 4px 14px;
-	border-radius: 14px;
-	background: #111111;
-	color: #fff;
-	font-size: 13px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border: 1px solid #e7e7e7;
+	border-radius: 50%;
+	color: #777;
+	font-size: 18px;
 	text-decoration: none;
 }
-#content ul.profile-menu li a:hover {
-	background: #E87A2D;
-	color: #fff;
+#content ul.profile-menu li a:hover,
+#content ul.profile-menu li a:active {
+	border-color: #0066cc;
+	color: #0066cc;
 }
 #content .honors-board {
 	display: flex;
@@ -1669,14 +1680,49 @@ a.author-link:active {
 }
 #content .alumni-head {
 	display: flex;
+	flex-direction: column;
 	align-items: center;
-	gap: 12px;
+	gap: 8px;
 }
 #content .member-avatar {
-	width: 44px;
-	height: 44px;
+	width: 80px;
+	height: 80px;
 	border-radius: 50%;
 	object-fit: cover;
 	flex: 0 0 auto;
 	border: none;
+}
+
+/* Members grids: three per line on desktop, two on tablets, one on phones */
+@media (max-width: 720px) {
+	#content .member-grid,
+	#content .alumni-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+@media (max-width: 480px) {
+	#content .member-grid,
+	#content .alumni-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* Author page header: photo with profile links */
+#content .author-header {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 14px;
+	margin: 8px 0 24px 0;
+}
+#content .author-photo {
+	width: 140px;
+	height: 140px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: none;
+	flex: 0 0 auto;
+}
+#content .author-header .profile-menu {
+	margin: 0;
 }

@@ -1,0 +1,13 @@
+<div class="member-card">
+  <img class="member-photo" src="{{ include.member.url | relative_url }}profile.jpg" alt="{{ include.member.author_name }}" onerror="this.onerror=null;this.src='{{ '/assets/images/member-placeholder.svg' | relative_url }}'" />
+  <a class="member-name" href="{{ include.member.url | relative_url }}">{{ include.member.author_name }}</a>
+  {% if include.member.position %}<span class="role-badge">{{ include.member.position }}</span>{% endif %}
+  {% if include.member.homepage or include.member.dblp or include.member.lattes or include.member.csindexbr %}
+  <div class="member-links">
+    {% if include.member.homepage %}<a href="{{ include.member.homepage }}">Homepage</a>{% endif %}
+    {% if include.member.dblp %}<a href="{{ include.member.dblp }}">DBLP</a>{% endif %}
+    {% if include.member.lattes %}<a href="{{ include.member.lattes }}">Lattes</a>{% endif %}
+    {% if include.member.csindexbr %}<a href="{{ include.member.csindexbr }}">CSIndexbr</a>{% endif %}
+  </div>
+  {% endif %}
+</div>
