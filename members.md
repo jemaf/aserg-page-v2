@@ -68,7 +68,8 @@ title: Members
 {% assign seen = "" | split: "" %}
 {% assign theses_newest_first = site.theses | sort: "year" | reverse %}
 {% for t in theses_newest_first %}
-  {% assign author = site.pages | where_exp: "x", "x.layout == 'author'" | where_exp: "x", "x.author_name == t.author or x.aliases contains t.author" | first %}
+  {% assign author = site.pages | where_exp: "x", "x.layout == 'author'" | where_exp: "x", "x.author_name == t.author" | first %}
+  {% unless author %}{% assign author = site.pages | where_exp: "x", "x.layout == 'author'" | where_exp: "x", "x.aliases contains t.author" | first %}{% endunless %}
   {% if author %}{% unless seen contains author.author_name %}{% if author.alumni == true or author.role == nil %}
     {% assign seen = seen | push: author.author_name %}
     {% assign names = author.aliases | push: author.author_name %}
