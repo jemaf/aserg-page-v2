@@ -1474,8 +1474,8 @@ a.author-link:visited {
 }
 a.author-link:hover,
 a.author-link:active {
-	color: #ff4b33;
-	border-bottom-color: #ff4b33;
+	color: #111;
+	border-bottom: 1px solid #111;
 }
 
 /* Members page */
@@ -1503,11 +1503,11 @@ a.author-link:active {
 	display: block;
 	font-size: 16px;
 	font-weight: bold;
-	color: #222;
+	color: #000;
 	text-decoration: none;
 }
 #content .member-card .member-name:hover {
-	color: #ff4b33;
+	color: #555;
 }
 #content .member-card .role-badge {
 	display: inline-block;
@@ -1517,8 +1517,8 @@ a.author-link:active {
 	line-height: 16px;
 	text-transform: uppercase;
 	letter-spacing: 0.05em;
-	color: #fff;
-	background: #0066cc;
+	color: #555;
+	background: #efefef;
 	border-radius: 3px;
 	padding: 2px 6px;
 }
@@ -1530,6 +1530,17 @@ a.author-link:active {
 }
 #content .member-card .member-links a {
 	margin-right: 10px;
+}
+#content .member-card .member-links a:link,
+#content .member-card .member-links a:visited {
+	color: inherit;
+	text-decoration: none;
+	border-bottom: 1px dotted #0066cc;
+}
+#content .member-card .member-links a:hover,
+#content .member-card .member-links a:active {
+	color: #111;
+	border-bottom: 1px solid #111;
 }
 #content .alumni-grid {
 	display: grid;
@@ -1553,12 +1564,12 @@ a.author-link:active {
 }
 #content .alumni-card a.alumni-name:link,
 #content .alumni-card a.alumni-name:visited {
-	color: #222;
+	color: #000;
 	font-weight: bold;
 	text-decoration: none;
 }
 #content .alumni-card a.alumni-name:hover {
-	color: #ff4b33;
+	color: #555;
 }
 #content .alumni-card .thesis-badges {
 	display: flex;
@@ -1571,7 +1582,7 @@ a.author-link:active {
 	display: inline-block;
 	font-size: 12px;
 	line-height: 18px;
-	border: 1px solid #0066cc;
+	border: 1px solid #888;
 	border-radius: 3px;
 	padding: 1px 8px;
 	text-decoration: none;
@@ -1580,19 +1591,19 @@ a.author-link:active {
 #content .alumni-card a.degree:link,
 #content .alumni-card a.degree:visited,
 #content .alumni-card span.degree {
-	color: #0066cc;
+	color: #555;
 }
 #content .alumni-card a.degree-phd:link,
 #content .alumni-card a.degree-phd:visited,
 #content .alumni-card span.degree-phd {
-	background: #0066cc;
+	background: #555;
 	color: #fff;
 }
 #content .alumni-card a.degree:hover,
 #content .alumni-card a.degree-phd:hover {
 	color: #fff;
-	background: #ff4b33;
-	border-color: #ff4b33;
+	background: #888;
+	border-color: #888;
 }
 
 /* Author page: profile menu (styled like the site menu bar), honors board */
@@ -1618,14 +1629,15 @@ a.author-link:active {
 	height: 40px;
 	border: 1px solid #e7e7e7;
 	border-radius: 50%;
-	color: #777;
+	color: #555;
 	font-size: 18px;
 	text-decoration: none;
 }
 #content ul.profile-menu li a:hover,
 #content ul.profile-menu li a:active {
-	border-color: #0066cc;
-	color: #0066cc;
+	border-color: #333;
+	background: #333;
+	color: #fff;
 }
 #content .honors-board {
 	display: flex;
