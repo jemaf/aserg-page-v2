@@ -1,0 +1,25 @@
+_publications_ptbr/2011-avalia-o-da-relev-ncia-dos-warnings-reportados-por.md
+  s_cea2f11d0e3c5c::t_54d726a295f6c3 7
+_publications/2009-guidelines-for-enabling-the-extraction-of-aspects-.md
+  s_cea2f11d0e3c5c::t_54d726a295f6c3 6,19
+_publications/2021-are-game-engines-software-frameworks-a-three-persp.md
+  s_cea2f11d0e3c5c::t_54d726a295f6c3 9,21
+_publications/2015-system-specific-source-code-transformations.md
+  s_cea2f11d0e3c5c::t_54d726a295f6c3 7-8,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e554e0105b7b32918175f81688ba5e809e291fd",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
