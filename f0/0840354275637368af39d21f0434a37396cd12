@@ -1,0 +1,39 @@
+authors/victor-veloso/index.md
+  s_cea2f11d0e3c5c::t_14262efddefd2c 6
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-5,7-9
+_includes/alumni_card.html
+  s_cea2f11d0e3c5c::t_919aa72ab76a9e 1
+  s_cea2f11d0e3c5c::t_73ddeabdd126d8 6
+authors/altino-alves/index.md
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-5,7-9
+  s_cea2f11d0e3c5c::t_14262efddefd2c 6
+authors/isadora-de-oliveira/index.md
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-7
+authors/livia-almeida/index.md
+  s_cea2f11d0e3c5c::t_14262efddefd2c 6
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-5,7-10
+authors/aylton-almeida/index.md
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-8
+authors/thiago-nicolini/index.md
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-5,7-9
+  s_cea2f11d0e3c5c::t_14262efddefd2c 6
+authors/gustavo-pereira/index.md
+  s_cea2f11d0e3c5c::t_273a5d641e5616 1-5,7-9
+  s_cea2f11d0e3c5c::t_14262efddefd2c 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f00840354275637368af39d21f0434a37396cd12",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
