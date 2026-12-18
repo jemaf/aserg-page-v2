@@ -4,8 +4,8 @@ title: "System Specific, Source Code Transformations"
 authors:
   - "Gustavo Santos"
   - "Nicolas Anquetil"
-  - "Anne Etiene"
-  - "StÃ©phane Ducasse"
+  - "Anne Etien"
+  - "Stéphane Ducasse"
   - "Marco Tulio Valente"
 venue: "31st IEEE International Conference on Software Maintenance and Evolution (ICSME)"
 year: 2015
@@ -18,7 +18,7 @@ award: ""
 
 {% raw %}
 @inproceedings{icsme2015c, 
-  author = {Gustavo Santos and Nicolas Anquetil and Anne Etiene and StÃ©phane Ducasse and Marco Tulio Valente}, 
+  author = {Gustavo Santos and Nicolas Anquetil and Anne Etien and Stéphane Ducasse and Marco Tulio Valente}, 
   title = {System Specific, Source Code Transformations}, 
   booktitle = {31st IEEE International Conference on Software Maintenance and Evolution (ICSME)}, 
   year = {2015}, 
