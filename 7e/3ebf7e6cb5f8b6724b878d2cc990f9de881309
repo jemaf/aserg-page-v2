@@ -1,0 +1,19 @@
+.github/ISSUE_TEMPLATE/novo-membro.md
+  s_cea2f11d0e3c5c::t_61f2b84bf6b4b8 1-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e3ebf7e6cb5f8b6724b878d2cc990f9de881309",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
