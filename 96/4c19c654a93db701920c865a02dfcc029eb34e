@@ -1,0 +1,21 @@
+members.md
+  s_cea2f11d0e3c5c::t_267e308f03aa20 71-72
+_includes/author_links.html
+  s_cea2f11d0e3c5c::t_267e308f03aa20 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "964c19c654a93db701920c865a02dfcc029eb34e",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
