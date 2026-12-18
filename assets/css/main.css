@@ -1726,3 +1726,10 @@ a.author-link:active {
 #content .author-header .profile-menu {
 	margin: 0;
 }
+
+#content .alumni-card .alumni-role {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #777;
+}

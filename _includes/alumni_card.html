@@ -1,0 +1,13 @@
+{% case include.member.role %}{% when "faculty" %}{% assign role_label = "Faculty" %}{% when "postdoc" %}{% assign role_label = "Post-doc" %}{% when "phd" %}{% assign role_label = "PhD student" %}{% when "msc" %}{% assign role_label = "MSc student" %}{% when "undergrad" %}{% assign role_label = "Undergraduate" %}{% else %}{% assign role_label = "" %}{% endcase %}
+<div class="alumni-card">
+  <div class="alumni-head">
+    <img class="member-avatar" src="{{ include.member.url | relative_url }}profile.jpg" alt="" onerror="this.onerror=null;this.src='{{ '/assets/images/member-placeholder.svg' | relative_url }}'" />
+    <a class="alumni-name" href="{{ include.member.url | relative_url }}">{{ include.member.author_name }}</a>
+    {% if role_label != "" %}<span class="alumni-role">{{ role_label }}</span>{% endif %}
+  </div>
+  {% if include.theses.size > 0 %}
+  <div class="thesis-badges">
+  {% for u in include.theses %}{% if u.type contains "PhD" %}{% assign degree = "PhD" %}{% assign css = "degree degree-phd" %}{% else %}{% assign degree = "MSc" %}{% assign css = "degree" %}{% endif %}{% if u.pdf_url %}<a class="{{ css }}" href="{{ u.pdf_url }}" target="_blank" title="{{ u.title | escape }}">{{ degree }} {{ u.year }}</a>{% else %}<span class="{{ css }}" title="{{ u.title | escape }}">{{ degree }} {{ u.year }}</span>{% endif %}{% endfor %}
+  </div>
+  {% endif %}
+</div>
