@@ -1,0 +1,43 @@
+members.md
+  s_cea2f11d0e3c5c::t_8dceb0cda305cb 10,16,20-63,71
+  s_cea2f11d0e3c5c::t_677d42dbe5539c 11-15,17
+_layouts/author.html
+  s_cea2f11d0e3c5c::t_1d120586bcefb0 11-12,14,20-22
+  s_cea2f11d0e3c5c::t_ac9240a8083f7c 13
+  s_cea2f11d0e3c5c::t_83fb5be29b240e 15-19
+_includes/member_card.html
+  s_cea2f11d0e3c5c::t_8dceb0cda305cb 1-13
+_layouts/default.html
+  s_cea2f11d0e3c5c::t_ac9240a8083f7c 17
+  s_cea2f11d0e3c5c::t_c9e88ed42a1387 18-20
+_includes/profile_link.html
+  s_cea2f11d0e3c5c::t_83fb5be29b240e 1
+_data/profile_icons.yml
+  s_cea2f11d0e3c5c::t_83fb5be29b240e 1-15
+assets/css/main.css
+  s_cea2f11d0e3c5c::t_528cb5debb23c2 1494-1495,1514,1527,1543-1544,1566
+  s_cea2f11d0e3c5c::t_c9e88ed42a1387 1602,1614-1620,1622
+  s_cea2f11d0e3c5c::t_0ac8fd77be3628 1598,1610,1625-1626
+  s_cea2f11d0e3c5c::t_8dceb0cda305cb 1485,1491,1502,1509,1512,1525,1531,1698,1704
+  s_cea2f11d0e3c5c::t_934f830d15f0a6 1683,1685,1688-1689
+  s_cea2f11d0e3c5c::t_1d120586bcefb0 1708-1712,1716-1728
+  s_cea2f11d0e3c5c::t_f216cbd07a79e4 1487,1536,1695-1697,1699-1703,1705-1707
+  s_cea2f11d0e3c5c::t_0a975c34dcda7b 1713-1715
+  s_cea2f11d0e3c5c::t_ac9240a8083f7c 1621,1627-1628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "17b5a93169b464e71b97b165a758cecdaafbcc21",
+  "prompts": {},
+  "sessions": {
+    "s_cea2f11d0e3c5c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ade40cfc-b39e-4200-a284-e99b1e698961",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "João Eduardo Montandon <edu.montandon@gmail.com>"
+    }
+  }
+}
